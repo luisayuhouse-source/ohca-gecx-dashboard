@@ -1,9 +1,9 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Sun Nov 29, 2026 at 6:11 PM EST",
- "currentWeek": 1,
- "currentWeekLabel": "Week 1",
+ "asOf": "Mon Nov 30, 2026 at 12:11 AM EST",
+ "currentWeek": 2,
+ "currentWeekLabel": "Week 2",
  "health": "At risk",
  "counts": {
   "total": 45,
@@ -33,14 +33,14 @@
    "label": "W1",
    "start": "Nov 23",
    "holiday": false,
-   "current": true
+   "current": false
   },
   {
    "n": 2,
    "label": "W2",
    "start": "Nov 30",
    "holiday": false,
-   "current": false
+   "current": true
   },
   {
    "n": 3,
@@ -310,6 +310,19 @@
    "due": "Dec 4",
    "end": "Dec 4",
    "overdue": false
+  },
+  {
+   "id": "A-07",
+   "type": "Action",
+   "title": "Validate expected outcomes for the regression test set (Spanish and Vietnamese linguists)",
+   "task": "Validate expected outcomes for the regression test set (Spanish and Vietnamese linguists)",
+   "description": "",
+   "owner": "OHCA",
+   "priority": "Medium",
+   "status": "Open",
+   "due": "Dec 11",
+   "end": "Dec 11",
+   "overdue": false
   }
  ],
  "upcoming": [
@@ -418,6 +431,19 @@
    "overdue": false
   },
   {
+   "id": "1.12",
+   "task": "Track B: run regression set on candidate agent via NICE test entry point",
+   "owner": "Onix AI Architect",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 3,
+   "endWk": 3,
+   "start": "Dec 7",
+   "end": "Dec 11",
+   "overdue": false
+  },
+  {
    "id": "1.13",
    "task": "Review data store (50+ sites, weekly refresh) and retrieval quality on test set",
    "owner": "Onix AI Architect",
@@ -440,6 +466,32 @@
    "startWk": 2,
    "endWk": 3,
    "start": "Nov 30",
+   "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "1.15",
+   "task": "Write Assessment & Path-to-Production Recommendation (findings, baseline, A vs B, backlog, targets)",
+   "owner": "Onix Lead Engineer",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 3,
+   "endWk": 3,
+   "start": "Dec 7",
+   "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "1.16",
+   "task": "DECISION GATE: present Assessment & Path-to-Production Recommendation (Milestone 1)",
+   "owner": "Onix PM",
+   "phase": "Assessment",
+   "type": "Milestone",
+   "status": "Not Started",
+   "startWk": 3,
+   "endWk": 3,
+   "start": "Dec 7",
    "end": "Dec 11",
    "overdue": false
   }
