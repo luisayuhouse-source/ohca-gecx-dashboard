@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 2, 2026 at 8:11 PM EST",
+ "asOf": "Thu Dec 3, 2026 at 10:00 AM EST",
  "currentWeek": 2,
  "currentWeekLabel": "Week 2",
  "health": "At risk",
@@ -11,7 +11,7 @@
   "inProgress": 5,
   "blocked": 0,
   "overdue": 0,
-  "openIssues": 1,
+  "openIssues": 3,
   "openRisks": 1
  },
  "nextMilestone": {
@@ -286,6 +286,19 @@
    "overdue": false
   },
   {
+   "id": "A-20",
+   "type": "Action",
+   "title": "Schedule service-account session with OMES and NICE; confirm JSON keys and required APIs",
+   "task": "Schedule service-account session with OMES and NICE; confirm JSON keys and required APIs",
+   "description": "",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 4",
+   "end": "Dec 4",
+   "overdue": false
+  },
+  {
    "id": "A-05",
    "type": "Action",
    "title": "Name all OHCA project roles, including Spanish and Vietnamese linguists, and confirm availability",
@@ -306,6 +319,19 @@
    "description": "Needed to review real conversations with missing or empty intent. View access only, no PHI/PII.",
    "owner": "OHCA",
    "priority": "Medium",
+   "status": "In Progress",
+   "due": "Dec 4",
+   "end": "Dec 4",
+   "overdue": false
+  },
+  {
+   "id": "A-22",
+   "type": "Action",
+   "title": "Add more intent-issue JSON examples and the Visio flow diagrams to the project folder",
+   "task": "Add more intent-issue JSON examples and the Visio flow diagrams to the project folder",
+   "description": "10 JSON examples added Dec 1; more to come. Flow diagrams document expected behavior.",
+   "owner": "OHCA",
+   "priority": "Medium",
    "status": "Open",
    "due": "Dec 4",
    "end": "Dec 4",
@@ -318,6 +344,19 @@
    "task": "Validate expected outcomes for the regression test set (Spanish and Vietnamese linguists)",
    "description": "",
    "owner": "OHCA",
+   "priority": "Medium",
+   "status": "Open",
+   "due": "Dec 11",
+   "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "A-21",
+   "type": "Action",
+   "title": "Create new NICE service accounts for DEV, TEST and PROD using the agreed naming convention",
+   "task": "Create new NICE service accounts for DEV, TEST and PROD using the agreed naming convention",
+   "description": "Names identify NICE, the environment, CCAI use and the agency. Legacy accounts stay until the new ones are verified.",
+   "owner": "NICE",
    "priority": "Medium",
    "status": "Open",
    "due": "Dec 11",
@@ -494,6 +533,20 @@
    "start": "Dec 7",
    "end": "Dec 11",
    "overdue": false
+  },
+  {
+   "id": "A-23",
+   "type": "Action",
+   "title": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
+   "task": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
+   "description": "",
+   "owner": "Onix Lead Engineer",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 11",
+   "end": "Dec 11",
+   "overdue": false,
+   "start": ""
   }
  ],
  "raid": [
@@ -502,13 +555,39 @@
    "type": "Issue",
    "title": "CX Agent Studio access blocked (404 error, API restricted at the organization level)",
    "task": "CX Agent Studio access blocked (404 error, API restricted at the organization level)",
-   "description": "Kat and Javier can't open CX Agent Studio in the dev/test environments, so the Track B half of the dual-track assessment can't start. OHCA to open a ServiceNow ticket with Google's justification; OMES (Stephen Jones's team) to enable the API.",
+   "description": "Kat and Javier can't open CX Agent Studio in the dev/test environments, so the Track B half of the dual-track assessment can't start. Dec 1: OHCA is confirming whether the ServiceNow ticket was submitted; Onix has followed up with Google on the justification write-up.",
    "owner": "OHCA",
    "priority": "High",
-   "status": "Open",
-   "due": "Dec 1",
-   "end": "Dec 1",
-   "overdue": true
+   "status": "In Progress",
+   "due": "Dec 4",
+   "end": "Dec 4",
+   "overdue": false
+  },
+  {
+   "id": "I-03",
+   "type": "Issue",
+   "title": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
+   "task": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
+   "description": "In production, the agent captures intent from the knowledge-source page it retrieves rather than the caller's question, so calls route to the wrong skill. Began around the Gemini 2.5 to 3.5 Flash update; Onix suspects underlying build issues are also contributing. OHCA has prioritized this fix.",
+   "owner": "Onix Lead Engineer",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 11",
+   "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "I-04",
+   "type": "Issue",
+   "title": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
+   "task": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
+   "description": "OHCA found the TEST environment was never provisioned or used, so production fixes can't be tested before release. OHCA is syncing the environments and cleaning up service accounts (see A-20, A-21).",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 11",
+   "end": "Dec 11",
+   "overdue": false
   },
   {
    "id": "R-01",
@@ -519,9 +598,9 @@
    "owner": "Onix PM",
    "priority": "High",
    "status": "Open",
-   "due": "Dec 1",
-   "end": "Dec 1",
-   "overdue": true
+   "due": "Dec 4",
+   "end": "Dec 4",
+   "overdue": false
   }
  ]
 }
