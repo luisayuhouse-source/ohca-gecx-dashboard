@@ -1,18 +1,18 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Thu Dec 3, 2026 at 10:00 AM EST",
+ "asOf": "Thu Dec 3, 2026 at 10:11 AM EST",
  "currentWeek": 2,
  "currentWeekLabel": "Week 2",
  "health": "At risk",
  "counts": {
   "total": 45,
   "done": 5,
-  "inProgress": 5,
+  "inProgress": 6,
   "blocked": 0,
   "overdue": 0,
   "openIssues": 3,
-  "openRisks": 1
+  "openRisks": 2
  },
  "nextMilestone": {
   "id": "1.16",
@@ -290,10 +290,10 @@
    "type": "Action",
    "title": "Schedule service-account session with OMES and NICE; confirm JSON keys and required APIs",
    "task": "Schedule service-account session with OMES and NICE; confirm JSON keys and required APIs",
-   "description": "",
+   "description": "OHCA, OMES and NICE working session (Dec 3, 3:00-4:30 PM ET): review new service accounts and permissions, update references in DEV and TEST, validate end to end, then decide on PROD.",
    "owner": "OHCA",
    "priority": "High",
-   "status": "Open",
+   "status": "In Progress",
    "due": "Dec 4",
    "end": "Dec 4",
    "overdue": false
@@ -344,19 +344,6 @@
    "task": "Validate expected outcomes for the regression test set (Spanish and Vietnamese linguists)",
    "description": "",
    "owner": "OHCA",
-   "priority": "Medium",
-   "status": "Open",
-   "due": "Dec 11",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
-   "id": "A-21",
-   "type": "Action",
-   "title": "Create new NICE service accounts for DEV, TEST and PROD using the agreed naming convention",
-   "task": "Create new NICE service accounts for DEV, TEST and PROD using the agreed naming convention",
-   "description": "Names identify NICE, the environment, CCAI use and the agency. Legacy accounts stay until the new ones are verified.",
-   "owner": "NICE",
    "priority": "Medium",
    "status": "Open",
    "due": "Dec 11",
@@ -449,7 +436,7 @@
    "owner": "Onix Lead Engineer",
    "phase": "Assessment",
    "type": "Task",
-   "status": "Not Started",
+   "status": "In Progress",
    "startWk": 1,
    "endWk": 3,
    "start": "Nov 23",
@@ -547,6 +534,20 @@
    "end": "Dec 11",
    "overdue": false,
    "start": ""
+  },
+  {
+   "id": "A-24",
+   "type": "Action",
+   "title": "Send OHCA a list of the documentation and data Onix still needs",
+   "task": "Send OHCA a list of the documentation and data Onix still needs",
+   "description": "OHCA shared the prior-vendor deliverables folder on Dec 1 and asked for a list of anything else needed so OHCA or OMES can supply it.",
+   "owner": "Onix AI Architect",
+   "priority": "Medium",
+   "status": "Open",
+   "due": "Dec 4",
+   "end": "Dec 4",
+   "overdue": false,
+   "start": ""
   }
  ],
  "raid": [
@@ -581,7 +582,7 @@
    "type": "Issue",
    "title": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
    "task": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
-   "description": "OHCA found the TEST environment was never provisioned or used, so production fixes can't be tested before release. OHCA is syncing the environments and cleaning up service accounts (see A-20, A-21).",
+   "description": "OHCA found the TEST environment was never provisioned or used: no NICE service account existed in the TEST project, so TEST has been non-functional and production fixes can't be tested before release. OHCA, OMES and NICE are syncing the environments (Dec 3 working session).",
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
@@ -600,6 +601,19 @@
    "status": "Open",
    "due": "Dec 4",
    "end": "Dec 4",
+   "overdue": false
+  },
+  {
+   "id": "R-02",
+   "type": "Risk",
+   "title": "Gemini 2.5 Flash retires Dec 12; model update not applied consistently (NICE environment still on 2.5)",
+   "task": "Gemini 2.5 Flash retires Dec 12; model update not applied consistently (NICE environment still on 2.5)",
+   "description": "The Gemini 3.5 Flash update did not propagate to every component, and the NICE environment still uses 2.5. If not migrated and validated in DEV/TEST before retirement, production could be affected. PROD model changes must be coordinated and done after hours.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 11",
+   "end": "Dec 11",
    "overdue": false
   }
  ]
