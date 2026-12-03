@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Thu Dec 3, 2026 at 10:11 AM EST",
+ "asOf": "Thu Dec 3, 2026 at 11:11 AM EST",
  "currentWeek": 2,
  "currentWeekLabel": "Week 2",
  "health": "At risk",
@@ -247,19 +247,6 @@
  ],
  "waiting": [
   {
-   "id": "A-15",
-   "type": "Action",
-   "title": "Share prior diagnosis notes, and the candidate CX Agent Studio agent's builder and current progress",
-   "task": "Share prior diagnosis notes, and the candidate CX Agent Studio agent's builder and current progress",
-   "description": "",
-   "owner": "Google",
-   "priority": "High",
-   "status": "Open",
-   "due": "Nov 27",
-   "end": "Nov 27",
-   "overdue": true
-  },
-  {
    "id": "A-04",
    "type": "Action",
    "title": "Provide non-prod environment, NICE test entry point and test phone numbers",
@@ -281,6 +268,19 @@
    "owner": "OHCA NICE Admin",
    "priority": "High",
    "status": "Open",
+   "due": "Dec 4",
+   "end": "Dec 4",
+   "overdue": false
+  },
+  {
+   "id": "A-15",
+   "type": "Action",
+   "title": "Share prior diagnosis notes, and the candidate CX Agent Studio agent's builder and current progress",
+   "task": "Share prior diagnosis notes, and the candidate CX Agent Studio agent's builder and current progress",
+   "description": "",
+   "owner": "Google",
+   "priority": "High",
+   "status": "In Progress",
    "due": "Dec 4",
    "end": "Dec 4",
    "overdue": false
