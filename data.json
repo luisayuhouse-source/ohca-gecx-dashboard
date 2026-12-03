@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Thu Dec 3, 2026 at 11:11 AM EST",
+ "asOf": "Thu Dec 3, 2026 at 12:11 PM EST",
  "currentWeek": 2,
  "currentWeekLabel": "Week 2",
  "health": "At risk",
@@ -606,14 +606,14 @@
   {
    "id": "R-02",
    "type": "Risk",
-   "title": "Gemini 2.5 Flash retires Dec 12; model update not applied consistently (NICE environment still on 2.5)",
-   "task": "Gemini 2.5 Flash retires Dec 12; model update not applied consistently (NICE environment still on 2.5)",
-   "description": "The Gemini 3.5 Flash update did not propagate to every component, and the NICE environment still uses 2.5. If not migrated and validated in DEV/TEST before retirement, production could be affected. PROD model changes must be coordinated and done after hours.",
+   "title": "Gemini 2.5 Flash turned down after Dec 23; model update not applied consistently (NICE environment still on 2.5)",
+   "task": "Gemini 2.5 Flash turned down after Dec 23; model update not applied consistently (NICE environment still on 2.5)",
+   "description": "The Gemini 3.5 Flash update did not propagate to every component, and the NICE environment still uses 2.5. Model changes can't be made until service accounts are provisioned and TEST works. If not migrated and validated before the turn-down, production could be affected. PROD changes must be coordinated and done after hours.",
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 11",
-   "end": "Dec 11",
+   "due": "Dec 18",
+   "end": "Dec 18",
    "overdue": false
   }
  ]
