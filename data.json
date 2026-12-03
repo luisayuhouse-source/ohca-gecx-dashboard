@@ -1,14 +1,14 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Thu Dec 3, 2026 at 12:11 PM EST",
+ "asOf": "Thu Dec 3, 2026 at 3:11 PM EST",
  "currentWeek": 2,
  "currentWeekLabel": "Week 2",
  "health": "At risk",
  "counts": {
-  "total": 45,
+  "total": 47,
   "done": 5,
-  "inProgress": 6,
+  "inProgress": 7,
   "blocked": 0,
   "overdue": 0,
   "openIssues": 3,
@@ -120,7 +120,7 @@
   },
   {
    "name": "Assessment",
-   "total": 15,
+   "total": 16,
    "done": 2,
    "pct": 13,
    "status": "In Progress",
@@ -131,7 +131,7 @@
   },
   {
    "name": "Build & Cutover",
-   "total": 20,
+   "total": 21,
    "done": 0,
    "pct": 0,
    "status": "Not Started",
@@ -177,6 +177,19 @@
    "endWk": 3,
    "start": "Dec 7",
    "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "2.24",
+   "task": "CHECKPOINT: Gemini 3.5 Flash migration validated in DEV and TEST (2.5 Flash turned down after Dec 23)",
+   "owner": "OHCA",
+   "phase": "Build & Cutover",
+   "type": "Milestone",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 4,
+   "start": "Dec 14",
+   "end": "Dec 18",
    "overdue": false
   },
   {
@@ -393,7 +406,7 @@
   },
   {
    "id": "1.5",
-   "task": "Analyze routing design: 100+ term-to-queue mapping across 6 queues; find overlaps / fall-through",
+   "task": "Analyze routing design: 100+ term-to-queue mapping across queues; find overlaps / fall-through",
    "owner": "Onix Lead Engineer",
    "phase": "Assessment",
    "type": "Task",
@@ -453,6 +466,19 @@
    "startWk": 1,
    "endWk": 3,
    "start": "Nov 23",
+   "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "1.19",
+   "task": "Production routing fix: diagnose why intent is taken from knowledge-source content (Member Services volume); implement and test fixes in DEV",
+   "owner": "Onix Lead Engineer",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "In Progress",
+   "startWk": 2,
+   "endWk": 3,
+   "start": "Nov 30",
    "end": "Dec 11",
    "overdue": false
   },
@@ -593,14 +619,14 @@
   {
    "id": "R-01",
    "type": "Risk",
-   "title": "Dec 11 decision gate at risk if CX Agent Studio access isn't in place by about Dec 1",
-   "task": "Dec 11 decision gate at risk if CX Agent Studio access isn't in place by about Dec 1",
-   "description": "Without CX Agent Studio, the Track B (candidate agent) evaluation can't run, so the Track A vs. B comparison may not be ready for the decision gate. Mitigation: Kat and Javier start with routing and intent analysis in the current agent (Call Center skill) while access is resolved.",
+   "title": "Dec 11 decision gate at risk: CX Agent Studio access must be working by Mon Dec 7 (hard date for Track B)",
+   "task": "Dec 11 decision gate at risk: CX Agent Studio access must be working by Mon Dec 7 (hard date for Track B)",
+   "description": "Without CX Agent Studio, the Track B (candidate agent) evaluation can't run. If access isn't working by Mon Dec 7, Track A findings are presented on Dec 11 and a Track B addendum follows once access is in place. Kat and Javier continue Track A work in the meantime.",
    "owner": "Onix PM",
    "priority": "High",
    "status": "Open",
-   "due": "Dec 4",
-   "end": "Dec 4",
+   "due": "Dec 7",
+   "end": "Dec 7",
    "overdue": false
   },
   {
