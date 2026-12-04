@@ -1,14 +1,14 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Thu Dec 3, 2026 at 3:11 PM EST",
+ "asOf": "Fri Dec 4, 2026 at 11:11 AM EST",
  "currentWeek": 2,
  "currentWeekLabel": "Week 2",
  "health": "At risk",
  "counts": {
   "total": 47,
-  "done": 5,
-  "inProgress": 7,
+  "done": 7,
+  "inProgress": 6,
   "blocked": 0,
   "overdue": 0,
   "openIssues": 3,
@@ -121,8 +121,8 @@
   {
    "name": "Assessment",
    "total": 16,
-   "done": 2,
-   "pct": 13,
+   "done": 4,
+   "pct": 25,
    "status": "In Progress",
    "startWk": 1,
    "endWk": 3,
@@ -260,19 +260,6 @@
  ],
  "waiting": [
   {
-   "id": "A-04",
-   "type": "Action",
-   "title": "Provide non-prod environment, NICE test entry point and test phone numbers",
-   "task": "Provide non-prod environment, NICE test entry point and test phone numbers",
-   "description": "Dialogflow CX dev and test environments are accessible (Nov 23). Still needed: NICE test entry point and test phone numbers.",
-   "owner": "OHCA NICE Admin",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 4",
-   "end": "Dec 4",
-   "overdue": false
-  },
-  {
    "id": "A-08",
    "type": "Action",
    "title": "Connect candidate CX Agent Studio agent to the NICE test entry point",
@@ -307,21 +294,21 @@
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 4",
-   "end": "Dec 4",
+   "due": "Dec 9",
+   "end": "Dec 9",
    "overdue": false
   },
   {
-   "id": "A-05",
+   "id": "A-26",
    "type": "Action",
-   "title": "Name all OHCA project roles, including Spanish and Vietnamese linguists, and confirm availability",
-   "task": "Name all OHCA project roles, including Spanish and Vietnamese linguists, and confirm availability",
-   "description": "Confirmed Nov 23: Sheila for decisions, Bhargav for technical data, Greg (Gainwell) as first NICE contact with John Stone (NICE). Still needed: business owner, UAT testers, and Spanish/Vietnamese linguists.",
-   "owner": "OHCA",
-   "priority": "Medium",
-   "status": "In Progress",
-   "due": "Dec 4",
-   "end": "Dec 4",
+   "title": "Review NICE configuration with NICE (service account and call handoff)",
+   "task": "Review NICE configuration with NICE (service account and call handoff)",
+   "description": "Onix doesn't have access to the service accounts, so the NICE-side configuration needs to be reviewed with NICE. This is most likely the missing piece behind the dead-air handoff.",
+   "owner": "NICE",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 9",
+   "end": "Dec 9",
    "overdue": false
   },
   {
@@ -379,35 +366,9 @@
    "overdue": false
   },
   {
-   "id": "1.3",
-   "task": "Run discovery sessions (up to 4 x 2 hrs)",
-   "owner": "Onix Lead Engineer",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 1,
-   "endWk": 2,
-   "start": "Nov 23",
-   "end": "Dec 4",
-   "overdue": false
-  },
-  {
    "id": "1.4",
-   "task": "Categorize tickets by root cause (speech, intent, routing, guardrails, knowledge, NICE); prioritize by caller impact",
+   "task": "Receive issue tickets by root cause (speech, intent, routing, guardrails, knowledge, NICE); prioritize by caller impact",
    "owner": "Onix AI Architect",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 1,
-   "endWk": 2,
-   "start": "Nov 23",
-   "end": "Dec 4",
-   "overdue": false
-  },
-  {
-   "id": "1.5",
-   "task": "Analyze routing design: 100+ term-to-queue mapping across queues; find overlaps / fall-through",
-   "owner": "Onix Lead Engineer",
    "phase": "Assessment",
    "type": "Task",
    "status": "In Progress",
@@ -428,6 +389,19 @@
    "endWk": 2,
    "start": "Nov 23",
    "end": "Dec 4",
+   "overdue": false
+  },
+  {
+   "id": "1.5",
+   "task": "Analyze routing design: 100+ term-to-queue mapping across queues; find overlaps / fall-through",
+   "owner": "Onix Lead Engineer",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "In Progress",
+   "startWk": 1,
+   "endWk": 3,
+   "start": "Nov 23",
+   "end": "Dec 11",
    "overdue": false
   },
   {
@@ -496,19 +470,6 @@
    "overdue": false
   },
   {
-   "id": "1.13",
-   "task": "Review data store (50+ sites, weekly refresh) and retrieval quality on test set",
-   "owner": "Onix AI Architect",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 2,
-   "endWk": 3,
-   "start": "Nov 30",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
    "id": "1.14",
    "task": "Review conversation logging, redaction and retention vs data-handling policy",
    "owner": "Onix Lead Engineer",
@@ -548,6 +509,20 @@
    "overdue": false
   },
   {
+   "id": "A-25",
+   "type": "Action",
+   "title": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
+   "task": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
+   "description": "Check in DEV whether the cause of the dead-air handoff can be found, and confirm where the older Gemini version is still referenced.",
+   "owner": "Onix Lead Engineer",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 9",
+   "end": "Dec 9",
+   "overdue": false,
+   "start": ""
+  },
+  {
    "id": "A-23",
    "type": "Action",
    "title": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
@@ -566,7 +541,7 @@
    "type": "Action",
    "title": "Send OHCA a list of the documentation and data Onix still needs",
    "task": "Send OHCA a list of the documentation and data Onix still needs",
-   "description": "OHCA shared the prior-vendor deliverables folder on Dec 1 and asked for a list of anything else needed so OHCA or OMES can supply it.",
+   "description": "OHCA shared the prior-vendor deliverables folder on Dec 1 and asked for a list of anything else needed so OHCA or OMES can supply it.\nDec 3: Javier finishing review as much as possible before heading out for boot camp for us to send findings to OHCA/Kat.",
    "owner": "Onix AI Architect",
    "priority": "Medium",
    "status": "Open",
@@ -582,12 +557,12 @@
    "type": "Issue",
    "title": "CX Agent Studio access blocked (404 error, API restricted at the organization level)",
    "task": "CX Agent Studio access blocked (404 error, API restricted at the organization level)",
-   "description": "Kat and Javier can't open CX Agent Studio in the dev/test environments, so the Track B half of the dual-track assessment can't start. Dec 1: OHCA is confirming whether the ServiceNow ticket was submitted; Onix has followed up with Google on the justification write-up.",
+   "description": "Kat and Javier can't open CX Agent Studio in the dev/test environments, so the Track B half of the dual-track assessment can't start. Dec 4: Google sent the justification write-up and OHCA has submitted the request; waiting on OMES to enable the API. Access needed by Mon Dec 7 for Track B (R-01).",
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 4",
-   "end": "Dec 4",
+   "due": "Dec 7",
+   "end": "Dec 7",
    "overdue": false
   },
   {
@@ -608,7 +583,7 @@
    "type": "Issue",
    "title": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
    "task": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
-   "description": "OHCA found the TEST environment was never provisioned or used: no NICE service account existed in the TEST project, so TEST has been non-functional and production fixes can't be tested before release. OHCA, OMES and NICE are syncing the environments (Dec 3 working session).",
+   "description": "OHCA found the TEST environment was never provisioned or used. As of the Dec 3 working session, the NICE service account still isn't in place, so calls NICE passes to the agent go to dead air. OHCA, OMES and NICE are syncing the environments; a NICE configuration review is next (A-26).",
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
