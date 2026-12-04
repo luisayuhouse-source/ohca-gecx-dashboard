@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Fri Dec 4, 2026 at 11:11 AM EST",
+ "asOf": "Fri Dec 4, 2026 at 1:11 PM EST",
  "currentWeek": 2,
  "currentWeekLabel": "Week 2",
  "health": "At risk",
@@ -125,9 +125,9 @@
    "pct": 25,
    "status": "In Progress",
    "startWk": 1,
-   "endWk": 3,
+   "endWk": 4,
    "start": "Nov 23",
-   "end": "Dec 11"
+   "end": "Dec 18"
   },
   {
    "name": "Build & Cutover",
@@ -303,7 +303,7 @@
    "type": "Action",
    "title": "Review NICE configuration with NICE (service account and call handoff)",
    "task": "Review NICE configuration with NICE (service account and call handoff)",
-   "description": "Onix doesn't have access to the service accounts, so the NICE-side configuration needs to be reviewed with NICE. This is most likely the missing piece behind the dead-air handoff.",
+   "description": "Onix doesn't have access to the service accounts, so the NICE-side configuration needs to be understood from NICE. First step: request a NICE configuration design document showing how NICE connects to Dialogflow; a working session with NICE only if the document doesn't answer the questions.",
    "owner": "NICE",
    "priority": "High",
    "status": "Open",
@@ -368,19 +368,6 @@
   {
    "id": "1.4",
    "task": "Receive issue tickets by root cause (speech, intent, routing, guardrails, knowledge, NICE); prioritize by caller impact",
-   "owner": "Onix AI Architect",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 1,
-   "endWk": 2,
-   "start": "Nov 23",
-   "end": "Dec 4",
-   "overdue": false
-  },
-  {
-   "id": "1.6",
-   "task": "Build regression test set (<=150): each queue, top tickets, medical terms, ES/VI, out-of-scope, prompt attacks, no-input/no-match",
    "owner": "Onix AI Architect",
    "phase": "Assessment",
    "type": "Task",
@@ -509,6 +496,33 @@
    "overdue": false
   },
   {
+   "id": "1.6",
+   "task": "Build regression test set (<=150): each queue, top tickets, medical terms, ES/VI, out-of-scope, prompt attacks, no-input/no-match",
+   "owner": "Onix AI Architect",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "In Progress",
+   "startWk": 1,
+   "endWk": 4,
+   "start": "Nov 23",
+   "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "A-28",
+   "type": "Action",
+   "title": "Build a table of the most frequent production call issues from the production call logs",
+   "task": "Build a table of the most frequent production call issues from the production call logs",
+   "description": "Categorize the production call IDs to identify the most common problems and prioritize fixes.",
+   "owner": "Onix AI Architect",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 8",
+   "end": "Dec 8",
+   "overdue": false,
+   "start": ""
+  },
+  {
    "id": "A-25",
    "type": "Action",
    "title": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
@@ -541,7 +555,21 @@
    "type": "Action",
    "title": "Send OHCA a list of the documentation and data Onix still needs",
    "task": "Send OHCA a list of the documentation and data Onix still needs",
-   "description": "OHCA shared the prior-vendor deliverables folder on Dec 1 and asked for a list of anything else needed so OHCA or OMES can supply it.\nDec 3: Javier finishing review as much as possible before heading out for boot camp for us to send findings to OHCA/Kat.",
+   "description": "OHCA shared the prior-vendor deliverables folder on Dec 1 and asked for a list of anything else needed so OHCA or OMES can supply it.",
+   "owner": "Onix AI Architect",
+   "priority": "Medium",
+   "status": "Open",
+   "due": "Dec 4",
+   "end": "Dec 4",
+   "overdue": false,
+   "start": ""
+  },
+  {
+   "id": "A-27",
+   "type": "Action",
+   "title": "Send bullet points and questions on NICE configuration and agent design",
+   "task": "Send bullet points and questions on NICE configuration and agent design",
+   "description": "Questions to guide the NICE design-document request (A-26) or a short working session with NICE.",
    "owner": "Onix AI Architect",
    "priority": "Medium",
    "status": "Open",
