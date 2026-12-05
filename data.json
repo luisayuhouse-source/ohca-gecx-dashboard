@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Fri Dec 4, 2026 at 3:51 PM EST",
+ "asOf": "Sat Dec 5, 2026 at 12:11 AM EST",
  "currentWeek": 2,
  "currentWeekLabel": "Week 2",
  "health": "At risk",
@@ -10,7 +10,7 @@
   "done": 7,
   "inProgress": 7,
   "blocked": 0,
-  "overdue": 0,
+  "overdue": 1,
   "openIssues": 3,
   "openRisks": 2
  },
@@ -270,7 +270,7 @@
    "status": "Open",
    "due": "Dec 4",
    "end": "Dec 4",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "A-15",
@@ -283,7 +283,7 @@
    "status": "In Progress",
    "due": "Dec 4",
    "end": "Dec 4",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "A-20",
@@ -322,7 +322,7 @@
    "status": "In Progress",
    "due": "Dec 4",
    "end": "Dec 4",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "A-22",
@@ -335,7 +335,7 @@
    "status": "Open",
    "due": "Dec 4",
    "end": "Dec 4",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "A-07",
@@ -363,7 +363,7 @@
    "endWk": 2,
    "start": "Nov 23",
    "end": "Dec 4",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "1.4",
@@ -588,7 +588,7 @@
    "status": "Open",
    "due": "Dec 4",
    "end": "Dec 4",
-   "overdue": false,
+   "overdue": true,
    "start": ""
   },
   {
@@ -602,7 +602,7 @@
    "status": "Open",
    "due": "Dec 4",
    "end": "Dec 4",
-   "overdue": false,
+   "overdue": true,
    "start": ""
   }
  ],
