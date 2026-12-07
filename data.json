@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Mon Dec 7, 2026 at 12:11 PM EST",
+ "asOf": "Mon Dec 7, 2026 at 4:11 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -12,7 +12,7 @@
   "blocked": 0,
   "overdue": 1,
   "openIssues": 3,
-  "openRisks": 2
+  "openRisks": 3
  },
  "nextMilestone": {
   "id": "1.16",
@@ -755,7 +755,7 @@
    "type": "Issue",
    "title": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
    "task": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
-   "description": "In production, the agent captures intent from the knowledge-source page it retrieves rather than the caller's question, so calls route to the wrong skill. Began around the Gemini 2.5 to 3.5 Flash update; Onix suspects underlying build issues are also contributing. OHCA has prioritized this fix.",
+   "description": "In production, the agent captures intent from the knowledge-source page it retrieves rather than the caller's question, so calls route to the wrong skill. Dec 7: likely fix identified - (1) make the Gemini 3.5 Flash upgrade consistent across the whole agent, (2) add disambiguation examples (in progress), (3) small changes to the playbook instructions. Fixes need thorough testing before they go to production.",
    "owner": "Onix Lead Engineer",
    "priority": "High",
    "status": "In Progress",
@@ -782,6 +782,19 @@
    "title": "Dec 11 decision gate at risk: Track B continues but CX Agent Studio access is still pending",
    "task": "Dec 11 decision gate at risk: Track B continues but CX Agent Studio access is still pending",
    "description": "Google confirmed Track B continues. CX Agent Studio access now also waits on additional State onboarding documentation, so Track B can't be evaluated before Dec 11. Proposed: present Track A findings and the production fix plan on Dec 11, with the Track B evaluation following within about a week of access, or move the gate.",
+   "owner": "Onix PM",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 11",
+   "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "R-06",
+   "type": "Risk",
+   "title": "Production changes right before the holiday break without a full testing process could introduce new issues while no one is available",
+   "task": "Production changes right before the holiday break without a full testing process could introduce new issues while no one is available",
+   "description": "Production fixes are close, but OHCA doesn't yet have a quick, accurate and comprehensive testing process (TEST environment still being repaired). Changes made just before Dec 24 could cause new problems over the break with limited support.",
    "owner": "Onix PM",
    "priority": "High",
    "status": "Open",
