@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Mon Dec 7, 2026 at 12:11 AM EST",
+ "asOf": "Mon Dec 7, 2026 at 11:11 AM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -742,12 +742,12 @@
    "type": "Issue",
    "title": "CX Agent Studio access blocked (404 error, API restricted at the organization level)",
    "task": "CX Agent Studio access blocked (404 error, API restricted at the organization level)",
-   "description": "Kat and Javier can't open CX Agent Studio in the dev/test environments, so the Track B half of the dual-track assessment can't start. Dec 4: Google sent the justification write-up and OHCA has submitted the request; waiting on OMES to enable the API. Access needed by Mon Dec 7 for Track B (R-01).",
+   "description": "Kat and Javier can't open CX Agent Studio in the dev/test environments, so the Track B half of the dual-track assessment can't start. Dec 4: escalated by OHCA leadership to OMES; enablement expected early the week of Dec 7. Kat and Google will work together this week to unblock agent creation.",
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 7",
-   "end": "Dec 7",
+   "due": "Dec 9",
+   "end": "Dec 9",
    "overdue": false
   },
   {
@@ -779,14 +779,14 @@
   {
    "id": "R-01",
    "type": "Risk",
-   "title": "Dec 11 decision gate at risk: CX Agent Studio access must be working by Mon Dec 7 (hard date for Track B)",
-   "task": "Dec 11 decision gate at risk: CX Agent Studio access must be working by Mon Dec 7 (hard date for Track B)",
-   "description": "Without CX Agent Studio, the Track B (candidate agent) evaluation can't run. If access isn't working by Mon Dec 7, Track A findings are presented on Dec 11 and a Track B addendum follows once access is in place. Kat and Javier continue Track A work in the meantime.",
+   "title": "Dec 11 decision gate at risk: Track B continues but CX Agent Studio access is still pending",
+   "task": "Dec 11 decision gate at risk: Track B continues but CX Agent Studio access is still pending",
+   "description": "Google confirmed Track B continues. Access was needed by Dec 7 to evaluate Track B before the Dec 11 gate; it is now expected early this week. Proposed: present Track A findings and the production fix plan on Dec 11, with the Track B evaluation following within about a week of access, or move the gate.",
    "owner": "Onix PM",
    "priority": "High",
    "status": "Open",
-   "due": "Dec 7",
-   "end": "Dec 7",
+   "due": "Dec 11",
+   "end": "Dec 11",
    "overdue": false
   },
   {
@@ -794,7 +794,7 @@
    "type": "Risk",
    "title": "Gemini 2.5 Flash turned down after Dec 23; model update not applied consistently (NICE environment still on 2.5)",
    "task": "Gemini 2.5 Flash turned down after Dec 23; model update not applied consistently (NICE environment still on 2.5)",
-   "description": "The Gemini 3.5 Flash update did not propagate to every component, and the NICE environment still uses 2.5. Model changes can't be made until service accounts are provisioned and TEST works. If not migrated and validated before the turn-down, production could be affected. PROD changes must be coordinated and done after hours.",
+   "description": "Dec 3: Gemini 3.5 Flash is now configured in the data store (the missed component), the process is documented, and OHCA has opened a ticket with OMES to promote it to production. Still to confirm: the NICE environment's model and production validation before the Dec 23 turn-down. PROD changes are coordinated and done after hours.",
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
