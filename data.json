@@ -1,9 +1,9 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Sun Dec 6, 2026 at 6:11 PM EST",
- "currentWeek": 2,
- "currentWeekLabel": "Week 2",
+ "asOf": "Mon Dec 7, 2026 at 12:11 AM EST",
+ "currentWeek": 3,
+ "currentWeekLabel": "Week 3",
  "health": "At risk",
  "counts": {
   "total": 48,
@@ -40,14 +40,14 @@
    "label": "W2",
    "start": "Nov 30",
    "holiday": false,
-   "current": true
+   "current": false
   },
   {
    "n": 3,
    "label": "W3",
    "start": "Dec 7",
    "holiday": false,
-   "current": false
+   "current": true
   },
   {
    "n": 4,
@@ -312,6 +312,32 @@
    "overdue": false
   },
   {
+   "id": "A-04",
+   "type": "Action",
+   "title": "Provide non-prod environment, NICE test entry point and test phone numbers",
+   "task": "Provide non-prod environment, NICE test entry point and test phone numbers",
+   "description": "Dialogflow CX dev and test environments are accessible (Nov 23). Still needed: NICE test entry point and test phone numbers.",
+   "owner": "OHCA NICE Admin",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 15",
+   "end": "Dec 15",
+   "overdue": false
+  },
+  {
+   "id": "A-09",
+   "type": "Action",
+   "title": "OHCA sign-off after the decision gate: confirm Track A or Track B, and approve priority production fixes",
+   "task": "OHCA sign-off after the decision gate: confirm Track A or Track B, and approve priority production fixes",
+   "description": "Within 2 business days of the Dec 11 recommendation, OHCA confirms the path (Track A: stabilize the current agent, or Track B: build the CX Agent Studio agent) and approves the priority fixes that can go to production ahead of the full build. The build phase starts once this is confirmed.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 15",
+   "end": "Dec 15",
+   "overdue": false
+  },
+  {
    "id": "A-18",
    "type": "Action",
    "title": "Provide Onix view-only access to production conversation logs",
@@ -352,19 +378,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "1.2",
-   "task": "Validate access: DFCX, CX Agent Studio, logging, data stores; read-only prod + NICE config",
-   "owner": "Onix AI Architect",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 1,
-   "endWk": 2,
-   "start": "Nov 23",
-   "end": "Dec 4",
-   "overdue": true
-  },
   {
    "id": "1.4",
    "task": "Receive issue tickets by root cause (speech, intent, routing, guardrails, knowledge, NICE); prioritize by caller impact",
@@ -519,6 +532,123 @@
    "endWk": 4,
    "start": "Nov 23",
    "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "2.1",
+   "task": "Load remediation backlog into tracker; plan W3-W6 work",
+   "owner": "Onix PM",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 4,
+   "start": "Dec 14",
+   "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "2.24",
+   "task": "CHECKPOINT: Gemini 3.5 Flash migration validated in DEV and TEST (2.5 Flash turned down after Dec 23)",
+   "owner": "OHCA",
+   "phase": "Build & Cutover",
+   "type": "Milestone",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 4,
+   "start": "Dec 14",
+   "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "2.3",
+   "task": "Document skill/queue identifiers passed to NICE; hand off to NICE admin",
+   "owner": "Onix Lead Engineer",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 5,
+   "start": "Dec 14",
+   "end": "Dec 25",
+   "overdue": false
+  },
+  {
+   "id": "2.2",
+   "task": "Redesign/implement agent routing: single entry point to the 6 primary queues and wider 31-queue environment; resolve overlaps and fall-through",
+   "owner": "Onix Lead Engineer",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 7,
+   "start": "Dec 14",
+   "end": "Jan 8",
+   "overdue": false
+  },
+  {
+   "id": "2.5",
+   "task": "Tune instructions, playbooks/flows, examples, session params for Medicaid terms + clarifying questions",
+   "owner": "Onix AI Architect",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 7,
+   "start": "Dec 14",
+   "end": "Jan 8",
+   "overdue": false
+  },
+  {
+   "id": "2.6",
+   "task": "Configure ASR model, speech adaptation, phrase boosting, voice settings",
+   "owner": "Onix AI Architect",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 7,
+   "start": "Dec 14",
+   "end": "Jan 8",
+   "overdue": false
+  },
+  {
+   "id": "2.7",
+   "task": "Guardrails: prompt-injection protection, scope limits, output controls, safe fallback to live-agent queue",
+   "owner": "Onix Lead Engineer",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 7,
+   "start": "Dec 14",
+   "end": "Jan 8",
+   "overdue": false
+  },
+  {
+   "id": "2.8",
+   "task": "Tune data-store grounding; targeted sub-page additions only where tests show gaps",
+   "owner": "Onix AI Architect",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 7,
+   "start": "Dec 14",
+   "end": "Jan 8",
+   "overdue": false
+  },
+  {
+   "id": "2.9",
+   "task": "IF TRACK B: build the production CX Agent Studio agent from the latest production DFCX export and discovery inputs (not only the RISE prototype)",
+   "owner": "Onix Lead Engineer",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 7,
+   "start": "Dec 14",
+   "end": "Jan 8",
    "overdue": false
   },
   {
