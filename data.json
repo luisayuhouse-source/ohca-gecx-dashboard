@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Tue Dec 8, 2026 at 1:48 PM EST",
+ "asOf": "Tue Dec 8, 2026 at 1:49 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -323,19 +323,6 @@
    "due": "Dec 17",
    "end": "Dec 17",
    "overdue": false
-  },
-  {
-   "id": "A-18",
-   "type": "Action",
-   "title": "Provide Onix view-only access to production conversation logs",
-   "task": "Provide Onix view-only access to production conversation logs",
-   "description": "Needed to review real conversations with missing or empty intent. View access only, no PHI/PII.",
-   "owner": "OHCA",
-   "priority": "Medium",
-   "status": "In Progress",
-   "due": "Dec 4",
-   "end": "Dec 4",
-   "overdue": true
   },
   {
    "id": "A-22",
