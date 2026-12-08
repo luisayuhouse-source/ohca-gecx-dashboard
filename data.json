@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Tue Dec 8, 2026 at 2:11 PM EST",
+ "asOf": "Tue Dec 8, 2026 at 3:11 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -418,19 +418,6 @@
    "overdue": false
   },
   {
-   "id": "1.19",
-   "task": "Production routing fix: diagnose why intent is taken from knowledge-source content (Member Services volume); implement and test fixes in DEV",
-   "owner": "Onix Lead Engineer",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 2,
-   "endWk": 3,
-   "start": "Nov 30",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
    "id": "1.20",
    "task": "Current-state design: document how the agent, routing and NICE handoff work today (prerequisite for production fixes)",
    "owner": "Onix Engineering",
@@ -479,6 +466,19 @@
    "startWk": 1,
    "endWk": 4,
    "start": "Nov 23",
+   "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "1.19",
+   "task": "Production routing fix: diagnose why intent is taken from knowledge-source content (Member Services volume); implement and test fixes in DEV",
+   "owner": "Onix Lead Engineer",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "In Progress",
+   "startWk": 2,
+   "endWk": 4,
+   "start": "Nov 30",
    "end": "Dec 18",
    "overdue": false
   },
@@ -627,20 +627,6 @@
    "start": ""
   },
   {
-   "id": "A-23",
-   "type": "Action",
-   "title": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
-   "task": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
-   "description": "Root cause analysis on the intent-issue examples OHCA provided; review findings mid-week; then start implementing and testing fixes in DEV.",
-   "owner": "Onix Lead Engineer",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 9",
-   "end": "Dec 9",
-   "overdue": false,
-   "start": ""
-  },
-  {
    "id": "A-25",
    "type": "Action",
    "title": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
@@ -665,6 +651,20 @@
    "status": "In Progress",
    "due": "Dec 11",
    "end": "Dec 11",
+   "overdue": false,
+   "start": ""
+  },
+  {
+   "id": "A-23",
+   "type": "Action",
+   "title": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
+   "task": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
+   "description": "Root cause analysis on the intent-issue examples OHCA provided; review findings mid-week; then start implementing and testing fixes in DEV.",
+   "owner": "Onix Lead Engineer",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 14",
+   "end": "Dec 14",
    "overdue": false,
    "start": ""
   },
@@ -733,8 +733,8 @@
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 11",
-   "end": "Dec 11",
+   "due": "Dec 14",
+   "end": "Dec 14",
    "overdue": false
   },
   {
