@@ -1,18 +1,18 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Tue Dec 8, 2026 at 1:49 PM EST",
+ "asOf": "Tue Dec 8, 2026 at 2:11 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
  "counts": {
   "total": 48,
-  "done": 7,
+  "done": 8,
   "inProgress": 8,
   "blocked": 0,
   "overdue": 1,
   "openIssues": 3,
-  "openRisks": 3
+  "openRisks": 2
  },
  "nextMilestone": {
   "id": "1.16",
@@ -132,9 +132,9 @@
   {
    "name": "Build & Cutover",
    "total": 21,
-   "done": 0,
-   "pct": 0,
-   "status": "Not Started",
+   "done": 1,
+   "pct": 5,
+   "status": "In Progress",
    "startWk": 4,
    "endWk": 9,
    "start": "Dec 14",
@@ -185,7 +185,7 @@
    "owner": "OHCA",
    "phase": "Build & Cutover",
    "type": "Milestone",
-   "status": "Not Started",
+   "status": "Done",
    "startWk": 4,
    "endWk": 4,
    "start": "Dec 14",
@@ -522,19 +522,6 @@
    "overdue": false
   },
   {
-   "id": "2.24",
-   "task": "CHECKPOINT: Gemini 3.5 Flash migration validated in DEV and TEST (2.5 Flash turned down after Dec 23)",
-   "owner": "OHCA",
-   "phase": "Build & Cutover",
-   "type": "Milestone",
-   "status": "Not Started",
-   "startWk": 4,
-   "endWk": 4,
-   "start": "Dec 14",
-   "end": "Dec 18",
-   "overdue": false
-  },
-  {
    "id": "2.3",
    "task": "Document skill/queue identifiers passed to NICE; hand off to NICE admin",
    "owner": "Onix Lead Engineer",
@@ -729,7 +716,7 @@
    "type": "Issue",
    "title": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
    "task": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
-   "description": "In production, the agent captures intent from the knowledge-source page it retrieves rather than the caller's question, so calls route to the wrong skill. Dec 7: likely fix identified - (1) make the Gemini 3.5 Flash upgrade consistent across the whole agent, (2) add disambiguation examples (in progress), (3) small changes to the playbook instructions. Fixes need thorough testing before they go to production.",
+   "description": "The agent was capturing intent from retrieved knowledge-source content rather than the caller's question, so calls routed to the wrong skill. Dec 8: significant improvement after the Gemini 3.5 Flash migration was completed in all environments and datastore references were corrected; the Member Services queue dropped from over an hour to about 12 calls waiting. Remaining: Onix intent-recognition fixes (disambiguation examples, minor playbook updates), released once TEST is validated.",
    "owner": "Onix Lead Engineer",
    "priority": "High",
    "status": "In Progress",
@@ -774,19 +761,6 @@
    "status": "Open",
    "due": "Dec 15",
    "end": "Dec 15",
-   "overdue": false
-  },
-  {
-   "id": "R-02",
-   "type": "Risk",
-   "title": "Gemini 2.5 Flash turned down after Dec 23; model update not applied consistently (NICE environment still on 2.5)",
-   "task": "Gemini 2.5 Flash turned down after Dec 23; model update not applied consistently (NICE environment still on 2.5)",
-   "description": "Dec 3: Gemini 3.5 Flash is now configured in the data store (the missed component), the process is documented, and OHCA has opened a ticket with OMES to promote it to production. Still to confirm: the NICE environment's model and production validation before the Dec 23 turn-down. PROD changes are coordinated and done after hours.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 18",
-   "end": "Dec 18",
    "overdue": false
   }
  ]
