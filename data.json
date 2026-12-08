@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Tue Dec 8, 2026 at 12:11 PM EST",
+ "asOf": "Tue Dec 8, 2026 at 1:42 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -21,10 +21,10 @@
   "phase": "Assessment",
   "type": "Milestone",
   "status": "In Progress",
-  "startWk": 3,
-  "endWk": 3,
-  "start": "Dec 7",
-  "end": "Dec 11",
+  "startWk": 4,
+  "endWk": 4,
+  "start": "Dec 14",
+  "end": "Dec 18",
   "overdue": false
  },
  "weeks": [
@@ -173,10 +173,10 @@
    "phase": "Assessment",
    "type": "Milestone",
    "status": "In Progress",
-   "startWk": 3,
-   "endWk": 3,
-   "start": "Dec 7",
-   "end": "Dec 11",
+   "startWk": 4,
+   "endWk": 4,
+   "start": "Dec 14",
+   "end": "Dec 18",
    "overdue": false
   },
   {
@@ -286,19 +286,6 @@
    "overdue": true
   },
   {
-   "id": "A-20",
-   "type": "Action",
-   "title": "Schedule service-account session with OMES and NICE; confirm JSON keys and required APIs",
-   "task": "Schedule service-account session with OMES and NICE; confirm JSON keys and required APIs",
-   "description": "Service-account request is open and waiting on the State's security review to approve NICE admin access. Once approved, the new NICE and OMES/OHCA service accounts are added to DEV, TEST and PROD; existing accounts stay until the new ones are in use and tested, then a separate cleanup ticket removes them.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 9",
-   "end": "Dec 9",
-   "overdue": false
-  },
-  {
    "id": "A-26",
    "type": "Action",
    "title": "Review NICE configuration with NICE (service account and call handoff)",
@@ -329,12 +316,12 @@
    "type": "Action",
    "title": "OHCA sign-off after the decision gate: confirm Track A or Track B, and approve priority production fixes",
    "task": "OHCA sign-off after the decision gate: confirm Track A or Track B, and approve priority production fixes",
-   "description": "Within 2 business days of the Dec 11 recommendation, OHCA confirms the path (Track A: stabilize the current agent, or Track B: build the CX Agent Studio agent) and approves the priority fixes that can go to production ahead of the full build. The build phase starts once this is confirmed.",
+   "description": "Within 2 business days of the decision-gate recommendation (now Mon Dec 14 - Tue Dec 15), OHCA confirms the plan for the selected path and approves the priority fixes that can go to production ahead of the full build. The build phase starts once this is confirmed.",
    "owner": "OHCA",
    "priority": "High",
    "status": "Open",
-   "due": "Dec 15",
-   "end": "Dec 15",
+   "due": "Dec 17",
+   "end": "Dec 17",
    "overdue": false
   },
   {
@@ -496,32 +483,6 @@
    "overdue": false
   },
   {
-   "id": "1.15",
-   "task": "Write Assessment & Path-to-Production Recommendation (findings, baseline, A vs B, backlog, targets)",
-   "owner": "Onix Lead Engineer",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 3,
-   "endWk": 3,
-   "start": "Dec 7",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
-   "id": "1.16",
-   "task": "DECISION GATE: present Assessment & Path-to-Production Recommendation (Milestone 1)",
-   "owner": "Onix PM",
-   "phase": "Assessment",
-   "type": "Milestone",
-   "status": "In Progress",
-   "startWk": 3,
-   "endWk": 3,
-   "start": "Dec 7",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
    "id": "1.6",
    "task": "Build regression test set (<=150): each queue, top tickets, medical terms, ES/VI, out-of-scope, prompt attacks, no-input/no-match",
    "owner": "Onix AI Architect",
@@ -531,6 +492,32 @@
    "startWk": 1,
    "endWk": 4,
    "start": "Nov 23",
+   "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "1.15",
+   "task": "Write Assessment & Path-to-Production Recommendation (findings, baseline, A vs B, backlog, targets)",
+   "owner": "Onix Lead Engineer",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 3,
+   "endWk": 4,
+   "start": "Dec 7",
+   "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "1.16",
+   "task": "DECISION GATE: present Assessment & Path-to-Production Recommendation (Milestone 1)",
+   "owner": "Onix PM",
+   "phase": "Assessment",
+   "type": "Milestone",
+   "status": "In Progress",
+   "startWk": 4,
+   "endWk": 4,
+   "start": "Dec 14",
    "end": "Dec 18",
    "overdue": false
   },
@@ -768,23 +755,10 @@
    "type": "Issue",
    "title": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
    "task": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
-   "description": "OHCA found the TEST environment was never provisioned or used. As of the Dec 3 working session, the NICE service account still isn't in place, so calls NICE passes to the agent go to dead air. OHCA, OMES and NICE are syncing the environments; a NICE configuration review is next (A-26).",
+   "description": "OHCA found the TEST environment was never provisioned or used, and calls NICE passed to the agent went to dead air. Dec 8: the service accounts and TEST role are now in place. Next: switch to the new accounts and retest the call handoff in DEV and TEST; NICE configuration review if issues remain (A-26).",
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 11",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
-   "id": "R-01",
-   "type": "Risk",
-   "title": "Dec 11 decision gate at risk: Track B continues but CX Agent Studio access is still pending",
-   "task": "Dec 11 decision gate at risk: Track B continues but CX Agent Studio access is still pending",
-   "description": "Google confirmed Track B continues. Onix submitted the State's onboarding documentation and the access requirements on Dec 8, but CX Agent Studio access is still pending, so Track B can't be evaluated before Dec 11. Proposed: present Track A findings and the production fix plan on Dec 11, with the Track B evaluation following within about a week of access, or move the gate.",
-   "owner": "Onix PM",
-   "priority": "High",
-   "status": "Open",
    "due": "Dec 11",
    "end": "Dec 11",
    "overdue": false
@@ -800,6 +774,19 @@
    "status": "Open",
    "due": "Dec 11",
    "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "R-01",
+   "type": "Risk",
+   "title": "Decision gate moved to Mon Dec 14 - Tue Dec 15 so the Track B plan reflects CX Agent Studio access",
+   "task": "Decision gate moved to Mon Dec 14 - Tue Dec 15 so the Track B plan reflects CX Agent Studio access",
+   "description": "Google selected Track B as the path. CX Agent Studio access is only now coming through, so the decision gate moves from Fri Dec 11 to Mon Dec 14 - Tue Dec 15. Remaining risk: further access delays push Track B build dates.",
+   "owner": "Onix PM",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 15",
+   "end": "Dec 15",
    "overdue": false
   },
   {
