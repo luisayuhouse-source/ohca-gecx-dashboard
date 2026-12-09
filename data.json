@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 9, 2026 at 12:11 PM EST",
+ "asOf": "Wed Dec 9, 2026 at 12:16 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -349,19 +349,6 @@
    "due": "Dec 4",
    "end": "Dec 4",
    "overdue": true
-  },
-  {
-   "id": "A-33",
-   "type": "Action",
-   "title": "OHCA: notify Kat whenever OMES makes updates in DEV, so changes aren't overwritten",
-   "task": "OHCA: notify Kat whenever OMES makes updates in DEV, so changes aren't overwritten",
-   "description": "",
-   "owner": "OHCA",
-   "priority": "Medium",
-   "status": "Open",
-   "due": "Dec 17",
-   "end": "Dec 17",
-   "overdue": false
   }
  ],
  "upcoming": [
@@ -535,20 +522,6 @@
    "overdue": false
   },
   {
-   "id": "A-29",
-   "type": "Action",
-   "title": "Document the current-state design of the agent and its routing (how it works today)",
-   "task": "Document the current-state design of the agent and its routing (how it works today)",
-   "description": "Existing documentation describes the intended design, not the current setup. A current-state design is needed before production fixes can be analyzed and tested safely.",
-   "owner": "Onix AI Architect",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 11",
-   "end": "Dec 11",
-   "overdue": false,
-   "start": ""
-  },
-  {
    "id": "A-23",
    "type": "Action",
    "title": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
@@ -570,23 +543,23 @@
    "description": "Check in DEV whether the cause of the dead-air handoff can be found, and confirm where the older Gemini version is still referenced.",
    "owner": "Onix Lead Engineer",
    "priority": "High",
-   "status": "Open",
+   "status": "In Progress",
    "due": "Dec 14",
    "end": "Dec 14",
    "overdue": false,
    "start": ""
   },
   {
-   "id": "A-28",
+   "id": "A-29",
    "type": "Action",
-   "title": "Build a table of the most frequent production call issues from the production call logs",
-   "task": "Build a table of the most frequent production call issues from the production call logs",
-   "description": "Categorize the production call IDs to identify the most common problems and prioritize fixes.",
+   "title": "Document the current-state design of the agent and its routing (how it works today)",
+   "task": "Document the current-state design of the agent and its routing (how it works today)",
+   "description": "Existing documentation describes the intended design, not the current setup. A current-state design is needed before production fixes can be analyzed and tested safely.",
    "owner": "Onix AI Architect",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 14",
-   "end": "Dec 14",
+   "due": "Dec 15",
+   "end": "Dec 15",
    "overdue": false,
    "start": ""
   }
