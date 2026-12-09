@@ -68,9 +68,9 @@
     position: sticky; left: 0; z-index: 3; background: var(--surface); }
   .g-label.ms { font-weight: 500; color: var(--muted); }
   .g-bar { align-self: center; height: 18px; border-radius: 4px; background: var(--bar); margin: 0 3px; position: relative; overflow: hidden; }
-  .g-bar.done { background: var(--bar-done); }
+  .g-bar.done { background: var(--ok); }
   .g-bar.blocked { background: var(--bad); }
-  .g-bar > i { position: absolute; inset: 0 auto 0 0; background: rgba(255,255,255,.35); }
+  .g-bar > i { position: absolute; inset: 0 auto 0 0; background: var(--ok); }
   .g-ms { align-self: center; justify-self: center; width: 13px; height: 13px; transform: rotate(45deg); background: var(--accent); }
   .g-ms.done { background: var(--ok); }
   .legend { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 12px; font-size: 12px; color: var(--muted); }
@@ -122,6 +122,12 @@
   .chg-group:first-child { padding-top: 0; }
   .from-to { white-space: nowrap; }
   .from-to s { color: var(--muted); }
+  .path li { align-items: center; }
+  .check { flex: none; width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--line); display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: transparent; margin-right: 12px; }
+  .check.on { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .path .t { flex: 1; display: flex; align-items: flex-start; }
+  .path .done-text { color: var(--muted); }
+  .path-intro { font-size: 13px; color: var(--muted); margin: 2px 0 10px; }
   h2 .count { font-weight: 500; color: var(--muted); font-size: 13px; margin-left: 6px; }
   @media print { .scroll-y, .gantt-scroll { max-height: none; overflow: visible; } }
   footer { color: var(--muted); font-size: 12px; margin-top: 8px; }
@@ -149,6 +155,13 @@
     <div class="tile"><div class="label">Tasks complete</div><div class="value" id="done"></div><div class="meter"><span id="doneBar"></span></div></div>
   </div>
 
+  <section id="path" hidden>
+    <h2>What gets us back on track<span class="count" id="pathCount"></span></h2>
+    <div class="path-intro">What needs to be complete before overall status returns to On track. Updates automatically from the project plan.</div>
+    <ul class="list path" id="pathList"></ul>
+    <div class="meter"><span id="pathBar"></span></div>
+  </section>
+
   <section id="changes" hidden>
     <div class="h2row">
       <h2>What changed<span class="count" id="chgCount"></span></h2>
@@ -167,7 +180,7 @@
     <div class="gantt-scroll" tabindex="0" aria-label="Timeline, scrollable"><div class="gantt" id="gantt"></div></div>
     <div class="legend">
       <span><i class="sw" style="background:var(--bar)"></i>Planned</span>
-      <span><i class="sw" style="background:var(--bar-done)"></i>Complete</span>
+      <span><i class="sw" style="background:var(--ok)"></i>Complete</span>
       <span><i class="sw" style="background:var(--bad)"></i>Blocked</span>
       <span><i class="sw" style="background:repeating-linear-gradient(135deg,var(--muted) 0 2px,transparent 2px 4px)"></i>Holiday break</span>
       <span><i class="sw" style="background:var(--today);opacity:.35"></i>Current week</span>
@@ -223,6 +236,7 @@
     $('doneBar').style.width = (d.counts.total ? Math.round(100 * d.counts.done / d.counts.total) : 0) + '%';
 
     renderGantt(d);
+    renderPath(d);
 
     function count(id, n) { $(id).textContent = n ? '· ' + n : ''; }
     count('raidCount', (d.raid || []).length);
@@ -253,6 +267,32 @@
     $('milestones').innerHTML = d.milestones.map(function (m) {
       return '<tr><td>' + esc(m.task) + '</td><td>' + esc(m.owner) + '</td><td class="num">Week of ' + esc(m.start) + '</td><td>' + pill(m.status) + '</td></tr>';
     }).join('');
+  }
+
+  /* Conditions for returning to On track. Each links to a plan item; an issue that is no longer listed has been closed. */
+  var PATH = [
+    { text: 'CX Agent Studio access confirmed working for the Onix team', raid: 'I-02' },
+    { text: 'TEST environment validated end to end, with the call handoff working in DEV and TEST', raid: 'I-04' },
+    { text: 'Member Services routing fixes released to production', raid: 'I-03' },
+    { text: 'Decision gate held and Track B delivery dates confirmed', milestone: '1.16' }
+  ];
+  function renderPath(d) {
+    if (d.health === 'On track') { $('path').hidden = true; return; }
+    var raid = {}, ms = {};
+    (d.raid || []).forEach(function (x) { raid[x.id] = x; });
+    (d.milestones || []).forEach(function (x) { ms[x.id] = x; });
+    var done = 0;
+    $('pathList').innerHTML = PATH.map(function (p) {
+      var x = p.raid ? raid[p.raid] : ms[p.milestone];
+      var isDone = p.raid ? !x : !!(x && (x.status === 'Done' || x.status === 'N/A'));
+      if (isDone) done++;
+      var meta = x && !isDone ? [x.owner, x.due || x.end ? 'target ' + (p.milestone ? 'week of ' + x.start : (x.due || x.end)) : ''].filter(Boolean).map(esc).join(' · ') : '';
+      return '<li><div class="t"><span class="check' + (isDone ? ' on' : '') + '" aria-hidden="true">✓</span><div' + (isDone ? ' class="done-text"' : '') + '>' + esc(p.text) +
+        (meta ? '<div class="meta">' + meta + '</div>' : '') + '</div></div>' + pill(isDone ? 'Done' : (x ? x.status : 'Not Started')) + '</li>';
+    }).join('');
+    $('pathCount').textContent = '· ' + done + ' of ' + PATH.length + ' complete';
+    $('pathBar').style.width = Math.round(100 * done / PATH.length) + '%';
+    $('path').hidden = false;
   }
 
   function renderGantt(d) {
