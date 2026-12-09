@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 9, 2026 at 3:11 PM EST",
+ "asOf": "Wed Dec 9, 2026 at 4:11 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -286,19 +286,6 @@
    "overdue": false
   },
   {
-   "id": "A-26",
-   "type": "Action",
-   "title": "Review NICE configuration with NICE (service account and call handoff)",
-   "task": "Review NICE configuration with NICE (service account and call handoff)",
-   "description": "Onix doesn't have access to the service accounts, so the NICE-side configuration needs to be understood from NICE. Dec 9: NICE design document received and with Onix for review; a working session with NICE only if the document doesn't answer the questions.",
-   "owner": "NICE",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 14",
-   "end": "Dec 14",
-   "overdue": false
-  },
-  {
    "id": "A-04",
    "type": "Action",
    "title": "Provide non-prod environment, NICE test entry point and test phone numbers",
@@ -542,6 +529,20 @@
    "task": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
    "description": "Check in DEV whether the cause of the dead-air handoff can be found, and confirm where the older Gemini version is still referenced.",
    "owner": "Onix Lead Engineer",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 14",
+   "end": "Dec 14",
+   "overdue": false,
+   "start": ""
+  },
+  {
+   "id": "A-26",
+   "type": "Action",
+   "title": "Review the NICE configuration design document (service account and call handoff)",
+   "task": "Review the NICE configuration design document (service account and call handoff)",
+   "description": "Onix doesn't have access to the service accounts, so the NICE-side configuration needs to be understood from NICE. Dec 9: NICE design document received and with Onix for review; a working session with NICE only if the document doesn't answer the questions.",
+   "owner": "Onix AI Architect",
    "priority": "High",
    "status": "In Progress",
    "due": "Dec 14",
