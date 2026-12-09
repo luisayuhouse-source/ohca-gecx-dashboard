@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 9, 2026 at 5:11 PM EST",
+ "asOf": "Wed Dec 9, 2026 at 6:11 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -299,6 +299,19 @@
    "overdue": false
   },
   {
+   "id": "A-38",
+   "type": "Action",
+   "title": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
+   "task": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
+   "description": "Onix builds and tests the targeted fixes in DEV and TEST (target Dec 14). OHCA then tests them and confirms in writing that they're ready, ahead of the last production change (~Dec 16-17). OMES promotes changes to production.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 16",
+   "end": "Dec 16",
+   "overdue": false
+  },
+  {
    "id": "A-09",
    "type": "Action",
    "title": "OHCA sign-off after the decision gate: confirm the Track B path-to-production plan and approve priority production fixes",
@@ -349,6 +362,19 @@
    "due": "Dec 4",
    "end": "Dec 4",
    "overdue": true
+  },
+  {
+   "id": "A-40",
+   "type": "Action",
+   "title": "Google: document the Gemini model migration steps for the current Dialogflow CX agent, for OMES",
+   "task": "Google: document the Gemini model migration steps for the current Dialogflow CX agent, for OMES",
+   "description": "",
+   "owner": "Google",
+   "priority": "Medium",
+   "status": "Open",
+   "due": "Dec 18",
+   "end": "Dec 18",
+   "overdue": false
   }
  ],
  "upcoming": [
@@ -507,20 +533,6 @@
    "start": "Dec 14",
    "end": "Jan 8",
    "overdue": false
-  },
-  {
-   "id": "A-37",
-   "type": "Action",
-   "title": "Export the most recent production Dialogflow CX agent as the starting input for the Track B build",
-   "task": "Export the most recent production Dialogflow CX agent as the starting input for the Track B build",
-   "description": "The new CX Agent Studio DEV agent is created from scratch; the latest production export is the reference for routing, terms and playbooks.",
-   "owner": "Onix Lead Engineer",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 11",
-   "end": "Dec 11",
-   "overdue": false,
-   "start": ""
   },
   {
    "id": "A-23",
