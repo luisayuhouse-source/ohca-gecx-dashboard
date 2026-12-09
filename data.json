@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 9, 2026 at 11:18 AM EST",
+ "asOf": "Wed Dec 9, 2026 at 11:27 AM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -12,7 +12,7 @@
   "blocked": 0,
   "overdue": 0,
   "openIssues": 3,
-  "openRisks": 2
+  "openRisks": 1
  },
  "nextMilestone": {
   "id": "1.16",
@@ -670,19 +670,6 @@
    "status": "Open",
    "due": "Dec 15",
    "end": "Dec 15",
-   "overdue": false
-  },
-  {
-   "id": "R-06",
-   "type": "Risk",
-   "title": "Production changes right before the holiday break without a full testing process could introduce new issues while no one is available",
-   "task": "Production changes right before the holiday break without a full testing process could introduce new issues while no one is available",
-   "description": "Production fixes are close, but OHCA doesn't yet have a quick, accurate and comprehensive testing process (TEST environment still being repaired). Changes made just before Dec 24 could cause new problems over the break with limited support.",
-   "owner": "Onix PM",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 17",
-   "end": "Dec 17",
    "overdue": false
   }
  ]
