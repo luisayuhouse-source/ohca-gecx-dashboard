@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 9, 2026 at 10:11 AM EST",
+ "asOf": "Wed Dec 9, 2026 at 11:11 AM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -262,8 +262,8 @@
   {
    "id": "A-15",
    "type": "Action",
-   "title": "Share prior diagnosis notes, and the candidate CX Agent Studio agent's builder and current progress",
-   "task": "Share prior diagnosis notes, and the candidate CX Agent Studio agent's builder and current progress",
+   "title": "Share the candidate CX Agent Studio agent's current status and hand it off for Track B",
+   "task": "Share the candidate CX Agent Studio agent's current status and hand it off for Track B",
    "description": "",
    "owner": "Google",
    "priority": "High",
@@ -625,7 +625,7 @@
    "type": "Issue",
    "title": "CX Agent Studio access blocked (404 error, API restricted at the organization level)",
    "task": "CX Agent Studio access blocked (404 error, API restricted at the organization level)",
-   "description": "Kat and Javier can't yet open CX Agent Studio in the dev/test environments, so Track B work can't start. Dec 8: the required onboarding documentation has been provided to OMES; waiting on OMES to grant access. Existing access stays in place.",
+   "description": "Kat and Javier can't yet open CX Agent Studio, so Track B work can't start. Dec 9: the State approved the onboarding documentation for Onix's team, and permissions are now being granted. Track B starts once access is confirmed working.",
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
