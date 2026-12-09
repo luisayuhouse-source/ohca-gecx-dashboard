@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 9, 2026 at 11:27 AM EST",
+ "asOf": "Wed Dec 9, 2026 at 12:11 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -588,34 +588,6 @@
    "due": "Dec 14",
    "end": "Dec 14",
    "overdue": false,
-   "start": ""
-  },
-  {
-   "id": "A-24",
-   "type": "Action",
-   "title": "Send OHCA a list of the documentation and data Onix still needs",
-   "task": "Send OHCA a list of the documentation and data Onix still needs",
-   "description": "OHCA shared the prior-vendor deliverables folder on Dec 1 and asked for a list of anything else needed so OHCA or OMES can supply it.",
-   "owner": "Onix AI Architect",
-   "priority": "Medium",
-   "status": "Open",
-   "due": "Dec 4",
-   "end": "Dec 4",
-   "overdue": true,
-   "start": ""
-  },
-  {
-   "id": "A-27",
-   "type": "Action",
-   "title": "Send bullet points and questions on NICE configuration and agent design",
-   "task": "Send bullet points and questions on NICE configuration and agent design",
-   "description": "Questions to guide the NICE design-document request (A-26) or a short working session with NICE.",
-   "owner": "Onix AI Architect",
-   "priority": "Medium",
-   "status": "Open",
-   "due": "Dec 4",
-   "end": "Dec 4",
-   "overdue": true,
    "start": ""
   }
  ],
