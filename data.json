@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 9, 2026 at 4:11 PM EST",
+ "asOf": "Wed Dec 9, 2026 at 5:11 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -260,19 +260,6 @@
  ],
  "waiting": [
   {
-   "id": "A-15",
-   "type": "Action",
-   "title": "Share the candidate CX Agent Studio agent's current status and hand it off for Track B",
-   "task": "Share the candidate CX Agent Studio agent's current status and hand it off for Track B",
-   "description": "",
-   "owner": "Google",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 11",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
    "id": "A-34",
    "type": "Action",
    "title": "OHCA: confirm how the CX Agent Studio DEV agent is set up (Onix creates it, or OMES does) so the Track B build can start",
@@ -281,6 +268,19 @@
    "owner": "OHCA",
    "priority": "High",
    "status": "Open",
+   "due": "Dec 11",
+   "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "A-36",
+   "type": "Action",
+   "title": "Grant Google's Customer Engineer CX Agent Studio access matching the Onix Lead Engineer's",
+   "task": "Grant Google's Customer Engineer CX Agent Studio access matching the Onix Lead Engineer's",
+   "description": "",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "In Progress",
    "due": "Dec 11",
    "end": "Dec 11",
    "overdue": false
@@ -507,6 +507,20 @@
    "start": "Dec 14",
    "end": "Jan 8",
    "overdue": false
+  },
+  {
+   "id": "A-37",
+   "type": "Action",
+   "title": "Export the most recent production Dialogflow CX agent as the starting input for the Track B build",
+   "task": "Export the most recent production Dialogflow CX agent as the starting input for the Track B build",
+   "description": "The new CX Agent Studio DEV agent is created from scratch; the latest production export is the reference for routing, terms and playbooks.",
+   "owner": "Onix Lead Engineer",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 11",
+   "end": "Dec 11",
+   "overdue": false,
+   "start": ""
   },
   {
    "id": "A-23",
