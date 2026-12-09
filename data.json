@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 9, 2026 at 12:35 PM EST",
+ "asOf": "Wed Dec 9, 2026 at 3:11 PM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -290,10 +290,10 @@
    "type": "Action",
    "title": "Review NICE configuration with NICE (service account and call handoff)",
    "task": "Review NICE configuration with NICE (service account and call handoff)",
-   "description": "Onix doesn't have access to the service accounts, so the NICE-side configuration needs to be understood from NICE. First step: request a NICE configuration design document showing how NICE connects to Dialogflow; a working session with NICE only if the document doesn't answer the questions.",
+   "description": "Onix doesn't have access to the service accounts, so the NICE-side configuration needs to be understood from NICE. Dec 9: NICE design document received and with Onix for review; a working session with NICE only if the document doesn't answer the questions.",
    "owner": "NICE",
    "priority": "High",
-   "status": "Open",
+   "status": "In Progress",
    "due": "Dec 14",
    "end": "Dec 14",
    "overdue": false
