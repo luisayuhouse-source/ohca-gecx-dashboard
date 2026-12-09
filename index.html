@@ -54,15 +54,18 @@
   .meter { height: 6px; background: var(--hatch); border-radius: 3px; overflow: hidden; margin-top: 8px; }
   .meter > span { display: block; height: 100%; background: var(--ok); }
 
-  .gantt-scroll { overflow-x: auto; }
+  .gantt-scroll { overflow: auto; max-height: 560px; overscroll-behavior: contain; }
   .gantt { display: grid; min-width: 760px; row-gap: 6px; font-size: 13px; }
-  .g-head { font-family: var(--mono); font-size: 11px; color: var(--muted); text-align: center; padding-bottom: 4px; line-height: 1.3; }
+  .g-head { font-family: var(--mono); font-size: 11px; color: var(--muted); text-align: center; padding-bottom: 4px; line-height: 1.3;
+    position: sticky; top: 0; z-index: 2; background: var(--surface); }
+  .g-corner { position: sticky; top: 0; left: 0; z-index: 4; background: var(--surface); }
   .g-head b { display: block; color: var(--ink); font-family: var(--font); font-size: 12px; }
   .g-head.current b { color: var(--today); }
   .g-cell { border-left: 1px solid var(--line); min-height: 26px; }
   .g-cell.holiday { background: repeating-linear-gradient(135deg, var(--hatch) 0 6px, transparent 6px 12px); }
   .g-cell.current { background: color-mix(in srgb, var(--today) 9%, transparent); }
-  .g-label { padding-right: 12px; align-self: center; font-weight: 600; min-width: 0; }
+  .g-label { padding-right: 12px; align-self: stretch; display: flex; flex-direction: column; justify-content: center; font-weight: 600; min-width: 0;
+    position: sticky; left: 0; z-index: 3; background: var(--surface); }
   .g-label.ms { font-weight: 500; color: var(--muted); }
   .g-bar { align-self: center; height: 18px; border-radius: 4px; background: var(--bar); margin: 0 3px; position: relative; overflow: hidden; }
   .g-bar.done { background: var(--bar-done); }
@@ -91,6 +94,36 @@
   td { padding: 10px 10px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
   td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
   .table-scroll { overflow-x: auto; }
+
+  /* Scrollable panels: keep long lists inside their card instead of growing the page. */
+  .scroll-y { max-height: 460px; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; padding-right: 4px;
+    background:
+      linear-gradient(var(--surface) 30%, transparent) top / 100% 28px no-repeat local,
+      linear-gradient(transparent, var(--surface) 70%) bottom / 100% 28px no-repeat local,
+      radial-gradient(farthest-side at 50% 0, rgba(0,0,0,.14), transparent) top / 100% 10px no-repeat scroll,
+      radial-gradient(farthest-side at 50% 100%, rgba(0,0,0,.14), transparent) bottom / 100% 10px no-repeat scroll; }
+  .two .scroll-y { max-height: 380px; }
+  .scroll-y.ms-wrap { max-height: 360px; overflow-x: auto; }
+  .ms-table thead th { position: sticky; top: 0; z-index: 1; background: var(--surface); }
+  .scroll-y:focus-visible, .gantt-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .scroll-y, .gantt-scroll { scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  .scroll-y::-webkit-scrollbar, .gantt-scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+  .scroll-y::-webkit-scrollbar-thumb, .gantt-scroll::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
+  .h2row { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between; margin-bottom: 4px; }
+  .h2row h2 { margin: 0; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .seg button { border: 0; border-radius: 0; padding: 5px 11px; font-weight: 500; color: var(--muted); }
+  .seg button + button { border-left: 1px solid var(--line); }
+  .seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .chg-basis { font-size: 13px; color: var(--muted); margin: 2px 0 12px; }
+  .chg-sum { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .chg-sum .pill { font-size: 13px; padding: 3px 11px; }
+  .chg-group { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; padding: 12px 0 2px; }
+  .chg-group:first-child { padding-top: 0; }
+  .from-to { white-space: nowrap; }
+  .from-to s { color: var(--muted); }
+  h2 .count { font-weight: 500; color: var(--muted); font-size: 13px; margin-left: 6px; }
+  @media print { .scroll-y, .gantt-scroll { max-height: none; overflow: visible; } }
   footer { color: var(--muted); font-size: 12px; margin-top: 8px; }
 
   @media (max-width: 860px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .two { grid-template-columns: 1fr; gap: 18px; } }
@@ -116,9 +149,22 @@
     <div class="tile"><div class="label">Tasks complete</div><div class="value" id="done"></div><div class="meter"><span id="doneBar"></span></div></div>
   </div>
 
+  <section id="changes" hidden>
+    <div class="h2row">
+      <h2>What changed<span class="count" id="chgCount"></span></h2>
+      <div class="seg" role="group" aria-label="Compare with">
+        <button type="button" data-mode="last" aria-pressed="true">Since last update</button>
+        <button type="button" data-mode="week" aria-pressed="false">Past 7 days</button>
+      </div>
+    </div>
+    <div class="chg-basis" id="chgBasis">Loading recent changes…</div>
+    <div class="chg-sum" id="chgSum"></div>
+    <div class="scroll-y" tabindex="0" aria-label="What changed, scrollable"><ul class="list" id="chgList"></ul></div>
+  </section>
+
   <section>
     <h2>Timeline</h2>
-    <div class="gantt-scroll"><div class="gantt" id="gantt"></div></div>
+    <div class="gantt-scroll" tabindex="0" aria-label="Timeline, scrollable"><div class="gantt" id="gantt"></div></div>
     <div class="legend">
       <span><i class="sw" style="background:var(--bar)"></i>Planned</span>
       <span><i class="sw" style="background:var(--bar-done)"></i>Complete</span>
@@ -129,18 +175,18 @@
   </section>
 
   <section>
-    <h2>Issues and risks</h2>
-    <ul class="list" id="raid"></ul>
+    <h2>Issues and risks<span class="count" id="raidCount"></span></h2>
+    <div class="scroll-y" tabindex="0" aria-label="Issues and risks, scrollable"><ul class="list" id="raid"></ul></div>
   </section>
 
   <div class="two">
-    <section><h2>Waiting on</h2><ul class="list" id="waiting"></ul></section>
-    <section><h2>This week and next</h2><ul class="list" id="upcoming"></ul></section>
+    <section><h2>Waiting on<span class="count" id="waitingCount"></span></h2><div class="scroll-y" tabindex="0" aria-label="Waiting on, scrollable"><ul class="list" id="waiting"></ul></div></section>
+    <section><h2>This week and next<span class="count" id="upcomingCount"></span></h2><div class="scroll-y" tabindex="0" aria-label="This week and next, scrollable"><ul class="list" id="upcoming"></ul></div></section>
   </div>
 
   <section style="margin-top:18px">
     <h2>Milestones</h2>
-    <div class="table-scroll"><table class="ms-table">
+    <div class="table-scroll scroll-y ms-wrap" tabindex="0" aria-label="Milestones, scrollable"><table class="ms-table">
       <thead><tr><th>Milestone</th><th>Owner</th><th>Planned week</th><th>Status</th></tr></thead>
       <tbody id="milestones"></tbody>
     </table></div>
@@ -178,6 +224,11 @@
 
     renderGantt(d);
 
+    function count(id, n) { $(id).textContent = n ? '· ' + n : ''; }
+    count('raidCount', (d.raid || []).length);
+    count('waitingCount', d.waiting.length);
+    count('upcomingCount', d.upcoming.length);
+
     var raid = d.raid || [];
     var typeClass = { Issue: 's-blocked', Risk: 's-risk', Action: 's-progress', Dependency: 's-progress', Decision: 's-not' };
     var prioClass = { High: 's-blocked', Medium: 's-risk', Low: 's-not' };
@@ -208,7 +259,7 @@
     var weeks = d.weeks, first = weeks.length ? weeks[0].n : 1;
     var g = $('gantt');
     g.style.gridTemplateColumns = 'minmax(150px, 220px) repeat(' + weeks.length + ', minmax(52px, 1fr))';
-    var html = '<div></div>';
+    var html = '<div class="g-corner"></div>';
     weeks.forEach(function (w) {
       html += '<div class="g-head' + (w.current ? ' current' : '') + '"><b>' + esc(w.label) + '</b>' + esc(w.start) + (w.holiday ? '<br>Holiday' : '') + '</div>';
     });
@@ -238,6 +289,164 @@
     g.innerHTML = html;
   }
 
+  /* ---------- What changed: compare the current data with an earlier published version (git history of data.json). ---------- */
+  var REPO = 'luisayuhouse-source/ohca-gecx-dashboard';
+  var chg = { mode: 'last', current: null, cache: {} };
+  var CLOSED = { 'Done': 1, 'Closed': 1, 'N/A': 1 };   // N/A counts as done or cancelled
+  function closedLabel(s) { return s === 'N/A' ? 'Cancelled' : s; }
+
+  function gh(path) {
+    return fetch('https://api.github.com/repos/' + REPO + path, { headers: { Accept: 'application/vnd.github+json' } })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  function rawAt(sha) {
+    return fetch('https://raw.githubusercontent.com/' + REPO + '/' + sha + '/data.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+
+  // Every item the page shows, keyed by ID, with where it appears.
+  function itemMap(d) {
+    var m = {};
+    function add(list, where) {
+      (list || []).forEach(function (x) {
+        if (!x || !x.id) return;
+        var e = m[x.id] || (m[x.id] = { id: x.id, title: x.title || x.task, type: x.type || '', status: x.status, due: x.due || x.end || '', owner: x.owner || '', where: {} });
+        e.where[where] = 1;
+        if (where === 'milestones') e.due = x.start ? 'week of ' + x.start : e.due;
+      });
+    }
+    add(d.raid, 'raid'); add(d.waiting, 'waiting'); add(d.milestones, 'milestones'); add(d.upcoming, 'upcoming');
+    return m;
+  }
+
+  function diff(now, then, between) {
+    var a = itemMap(now), b = itemMap(then), out = { closed: [], added: [], status: [], notes: [] };
+    Object.keys(a).forEach(function (id) {
+      var x = a[id], y = b[id];
+      if (!y) { if (x.where.raid || x.where.waiting) out.added.push({ item: x }); return; }
+      if (x.status !== y.status) {
+        (CLOSED[x.status] && !CLOSED[y.status] ? out.closed : out.status).push({ item: x, from: y.status, to: x.status });
+      }
+    });
+    // An item that drops off the page counts as closed when we can be sure: Issues/Risks leave only when closed;
+    // a "Waiting on" item leaves early only if its due date moved out, so count it only if it was already due.
+    // Snapshots in between catch items that opened and closed inside the period.
+    var today = asOfDate(now.asOf), last = {};
+    [then].concat(between || []).forEach(function (snap) {
+      var m = itemMap(snap);
+      Object.keys(m).forEach(function (id) { last[id] = m[id]; });
+    });
+    Object.keys(last).forEach(function (id) {
+      var y = last[id];
+      if (a[id] || (b[id] && CLOSED[b[id].status])) return;
+      if (CLOSED[y.status]) { if (y.where.raid || y.where.waiting || y.where.milestones) out.closed.push({ item: y, from: '', to: y.status }); return; }
+      var due = parseShort(y.due, today);
+      if (y.where.raid || (y.where.waiting && today && due && due <= today)) out.closed.push({ item: y, from: y.status, to: 'Closed' });
+    });
+    var dn = (now.counts && then.counts) ? now.counts.done - then.counts.done : 0;
+    if (dn > 0) out.notes.push({ cls: 's-done', text: '+' + dn + ' task' + (dn === 1 ? '' : 's') + ' done or cancelled (' + then.counts.done + ' → ' + now.counts.done + ' of ' + now.counts.total + ')' });
+    if (now.health !== then.health) out.notes.push({ cls: 's-not', text: 'Overall status: ' + then.health + ' → ' + now.health });
+    out.total = out.closed.length + out.added.length + out.status.length + out.notes.length;
+    return out;
+  }
+
+  function asOfDate(txt) {
+    var m = /([A-Z][a-z]{2}) (\d{1,2}), (\d{4})/.exec(txt || '');
+    return m ? new Date(m[1] + ' ' + m[2] + ', ' + m[3]) : null;
+  }
+  function parseShort(txt, ref) {           // "Dec 4" -> Date, year taken from the reference date
+    var m = /^([A-Z][a-z]{2}) (\d{1,2})$/.exec(txt || '');
+    if (!m || !ref) return null;
+    var d = new Date(m[1] + ' ' + m[2] + ', ' + ref.getFullYear());
+    if (d - ref > 180 * 864e5) d.setFullYear(d.getFullYear() - 1);
+    if (ref - d > 180 * 864e5) d.setFullYear(d.getFullYear() + 1);
+    return d;
+  }
+
+  // Baseline for "Since last update": the most recent earlier version with a visible change.
+  function baselineLast(cur, commits) {
+    var older = commits.slice(1), i = 0;
+    function step() {
+      if (i >= older.length) return older.length ? rawAt(older[older.length - 1].sha) : Promise.reject(new Error('none'));
+      var batch = older.slice(i, i + 6); i += 6;
+      return Promise.all(batch.map(function (c) { return rawAt(c.sha).catch(function () { return null; }); })).then(function (vs) {
+        for (var k = 0; k < vs.length; k++) if (vs[k] && diff(cur, vs[k]).total) return vs[k];
+        return step();
+      });
+    }
+    return step();
+  }
+  function baselineWeek() {
+    var since = new Date(Date.now() - 7 * 864e5).toISOString(), q = '/commits?path=data.json&per_page=100&since=' + encodeURIComponent(since);
+    var base = gh('/commits?path=data.json&per_page=1&until=' + encodeURIComponent(since)).then(function (cs) {
+      if (cs.length) return rawAt(cs[0].sha);
+      return gh('/commits?path=data.json&per_page=100').then(function (all) { return rawAt(all[all.length - 1].sha); });
+    });
+    // One snapshot per day in the period (the last publish of each day).
+    var mids = Promise.all([gh(q + '&page=1'), gh(q + '&page=2').catch(function () { return []; })]).then(function (pages) {
+      var seen = {}, pick = [];
+      pages[0].concat(pages[1]).forEach(function (c) {
+        var day = ((c.commit && c.commit.committer && c.commit.committer.date) || '').slice(0, 10);
+        if (day && !seen[day]) { seen[day] = 1; pick.push(c.sha); }
+      });
+      return Promise.all(pick.map(function (sha) { return rawAt(sha).catch(function () { return null; }); }));
+    }).then(function (vs) { return vs.filter(Boolean).reverse(); }).catch(function () { return []; });
+    return Promise.all([base, mids]).then(function (r) { return { old: r[0], between: r[1] }; });
+  }
+
+  function loadChanges(d) {
+    if (chg.current && chg.current.asOf === d.asOf && chg.cache[chg.mode]) return;
+    if (!chg.current || chg.current.asOf !== d.asOf) chg.cache = {};
+    chg.current = d;
+    $('changes').hidden = false;
+    var mode = chg.mode;
+    if (chg.cache[mode]) return showChanges(chg.cache[mode]);
+    $('chgBasis').textContent = 'Loading recent changes…';
+    var p = mode === 'week' ? baselineWeek()
+      : gh('/commits?path=data.json&per_page=48').then(function (cs) { return baselineLast(d, cs).then(function (old) { return { old: old, between: [] }; }); });
+    p.then(function (r) {
+      var old = r.old;
+      chg.cache[mode] = { old: old, diff: diff(d, old, r.between) };
+      if (chg.mode === mode) showChanges(chg.cache[mode]);
+    }).catch(function () {
+      $('chgBasis').textContent = 'Change history isn’t available right now. Try Refresh in a few minutes.';
+      $('chgSum').innerHTML = ''; $('chgList').innerHTML = ''; $('chgCount').textContent = '';
+    });
+  }
+
+  function showChanges(r) {
+    var x = r.diff;
+    $('chgBasis').textContent = 'Compared with the plan as of ' + (r.old.asOf || 'an earlier update') + '.';
+    $('chgCount').textContent = x.total ? '· ' + x.total : '';
+    var sum = [];
+    if (x.closed.length) sum.push('<span class="pill s-done">' + x.closed.length + ' closed, done or cancelled</span>');
+    if (x.added.length) sum.push('<span class="pill s-progress">' + x.added.length + ' new</span>');
+    if (x.status.length) sum.push('<span class="pill s-not">' + x.status.length + ' status change' + (x.status.length === 1 ? '' : 's') + '</span>');
+    x.notes.forEach(function (n) { sum.push('<span class="pill ' + n.cls + '">' + esc(n.text) + '</span>'); });
+    $('chgSum').innerHTML = sum.join('');
+
+    var typeClass = { Issue: 's-blocked', Risk: 's-risk', Action: 's-progress', Dependency: 's-progress', Decision: 's-not', Milestone: 's-done', Task: 's-not' };
+    function row(c, right) {
+      var it = c.item;
+      return '<li><div class="t">' + (it.type ? '<span class="tag ' + (typeClass[it.type] || 's-not') + '">' + esc(it.type) + '</span>' : '') + esc(it.title) +
+        '<div class="meta">' + esc(it.owner) + '</div></div><span class="from-to small">' + right + '</span></li>';
+    }
+    function ft(a, b) { return '<s>' + esc(a) + '</s> → ' + esc(b); }
+    var html = '';
+    if (x.closed.length) html += '<li class="chg-group">Closed, done or cancelled</li>' + x.closed.map(function (c) { return row(c, '<span class="pill s-done">' + esc(closedLabel(c.to)) + '</span>'); }).join('');
+    if (x.added.length) html += '<li class="chg-group">New</li>' + x.added.map(function (c) { return row(c, pill(c.item.status)); }).join('');
+    if (x.status.length) html += '<li class="chg-group">Status changes</li>' + x.status.map(function (c) { return row(c, ft(c.from, c.to)); }).join('');
+    $('chgList').innerHTML = html || '<li class="empty">No changes in this period.</li>';
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.seg button'), function (b) {
+    b.addEventListener('click', function () {
+      chg.mode = b.getAttribute('data-mode');
+      Array.prototype.forEach.call(document.querySelectorAll('.seg button'), function (o) { o.setAttribute('aria-pressed', String(o === b)); });
+      if (chg.current) loadChanges(chg.current);
+    });
+  });
+
   function showError(msg) {
     $('asof').textContent = msg;
   }
@@ -246,7 +455,7 @@
     if (btn) { btn.disabled = true; btn.textContent = 'Refreshing…'; }
     fetch('data.json?t=' + Date.now(), { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) { render(d); })
+      .then(function (d) { render(d); loadChanges(d); })
       .catch(function () { showError('Could not load the latest data. Try again in a minute.'); })
       .then(function () { if (btn) { btn.disabled = false; btn.textContent = 'Refresh'; } });
   }
