@@ -1,22 +1,22 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Tue Dec 8, 2026 at 3:11 PM EST",
+ "asOf": "Wed Dec 9, 2026 at 10:11 AM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
  "counts": {
   "total": 48,
-  "done": 8,
-  "inProgress": 8,
+  "done": 16,
+  "inProgress": 6,
   "blocked": 0,
-  "overdue": 1,
+  "overdue": 0,
   "openIssues": 3,
   "openRisks": 2
  },
  "nextMilestone": {
   "id": "1.16",
-  "task": "DECISION GATE: present Assessment & Path-to-Production Recommendation (Milestone 1)",
+  "task": "DECISION GATE: present Assessment & Track B Path-to-Production plan (Milestone 1)",
   "owner": "Onix PM",
   "phase": "Assessment",
   "type": "Milestone",
@@ -121,8 +121,8 @@
   {
    "name": "Assessment",
    "total": 17,
-   "done": 4,
-   "pct": 24,
+   "done": 7,
+   "pct": 41,
    "status": "In Progress",
    "startWk": 1,
    "endWk": 4,
@@ -132,8 +132,8 @@
   {
    "name": "Build & Cutover",
    "total": 21,
-   "done": 1,
-   "pct": 5,
+   "done": 6,
+   "pct": 29,
    "status": "In Progress",
    "startWk": 4,
    "endWk": 9,
@@ -168,7 +168,7 @@
   },
   {
    "id": "1.16",
-   "task": "DECISION GATE: present Assessment & Path-to-Production Recommendation (Milestone 1)",
+   "task": "DECISION GATE: present Assessment & Track B Path-to-Production plan (Milestone 1)",
    "owner": "Onix PM",
    "phase": "Assessment",
    "type": "Milestone",
@@ -260,19 +260,6 @@
  ],
  "waiting": [
   {
-   "id": "A-08",
-   "type": "Action",
-   "title": "Connect candidate CX Agent Studio agent to the NICE test entry point",
-   "task": "Connect candidate CX Agent Studio agent to the NICE test entry point",
-   "description": "If this is late, the Track B comparison slips past the decision gate.",
-   "owner": "OHCA NICE Admin",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 4",
-   "end": "Dec 4",
-   "overdue": true
-  },
-  {
    "id": "A-15",
    "type": "Action",
    "title": "Share prior diagnosis notes, and the candidate CX Agent Studio agent's builder and current progress",
@@ -281,9 +268,9 @@
    "owner": "Google",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 4",
-   "end": "Dec 4",
-   "overdue": true
+   "due": "Dec 11",
+   "end": "Dec 11",
+   "overdue": false
   },
   {
    "id": "A-26",
@@ -294,8 +281,8 @@
    "owner": "NICE",
    "priority": "High",
    "status": "Open",
-   "due": "Dec 9",
-   "end": "Dec 9",
+   "due": "Dec 14",
+   "end": "Dec 14",
    "overdue": false
   },
   {
@@ -314,14 +301,40 @@
   {
    "id": "A-09",
    "type": "Action",
-   "title": "OHCA sign-off after the decision gate: confirm Track A or Track B, and approve priority production fixes",
-   "task": "OHCA sign-off after the decision gate: confirm Track A or Track B, and approve priority production fixes",
+   "title": "OHCA sign-off after the decision gate: confirm the Track B path-to-production plan and approve priority production fixes",
+   "task": "OHCA sign-off after the decision gate: confirm the Track B path-to-production plan and approve priority production fixes",
    "description": "Within 2 business days of the decision-gate recommendation (now Mon Dec 14 - Tue Dec 15), OHCA confirms the plan for the selected path and approves the priority fixes that can go to production ahead of the full build. The build phase starts once this is confirmed.",
    "owner": "OHCA",
    "priority": "High",
    "status": "Open",
    "due": "Dec 17",
    "end": "Dec 17",
+   "overdue": false
+  },
+  {
+   "id": "A-32",
+   "type": "Action",
+   "title": "OHCA/OMES: keyword routing flows (SoonerCare, benefits, Medicaid) and 2 new skills for the Jan 1 eligibility mandate",
+   "task": "OHCA/OMES: keyword routing flows (SoonerCare, benefits, Medicaid) and 2 new skills for the Jan 1 eligibility mandate",
+   "description": "OHCA has opened tickets for OMES to add keyword routing flows to reduce misrouting on the current agent, and OMES is adding 2 new skills and related playbook updates for the Jan 1 mandate. Not Onix work.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 17",
+   "end": "Dec 17",
+   "overdue": false
+  },
+  {
+   "id": "A-08",
+   "type": "Action",
+   "title": "Connect candidate CX Agent Studio agent to the NICE test entry point",
+   "task": "Connect candidate CX Agent Studio agent to the NICE test entry point",
+   "description": "Starts once CX Agent Studio access is granted (I-02) and the NICE test entry point is available (A-04).",
+   "owner": "OHCA NICE Admin",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 18",
+   "end": "Dec 18",
    "overdue": false
   },
   {
@@ -338,46 +351,20 @@
    "overdue": true
   },
   {
-   "id": "A-07",
+   "id": "A-33",
    "type": "Action",
-   "title": "Validate expected outcomes for the regression test set (Spanish and Vietnamese linguists)",
-   "task": "Validate expected outcomes for the regression test set (Spanish and Vietnamese linguists)",
+   "title": "OHCA: notify Kat whenever OMES makes updates in DEV, so changes aren't overwritten",
+   "task": "OHCA: notify Kat whenever OMES makes updates in DEV, so changes aren't overwritten",
    "description": "",
    "owner": "OHCA",
    "priority": "Medium",
    "status": "Open",
-   "due": "Dec 11",
-   "end": "Dec 11",
+   "due": "Dec 17",
+   "end": "Dec 17",
    "overdue": false
   }
  ],
  "upcoming": [
-  {
-   "id": "1.4",
-   "task": "Receive issue tickets by root cause (speech, intent, routing, guardrails, knowledge, NICE); prioritize by caller impact",
-   "owner": "Onix AI Architect",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 1,
-   "endWk": 3,
-   "start": "Nov 23",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
-   "id": "1.5",
-   "task": "Analyze routing design: 100+ term-to-queue mapping across queues; find overlaps / fall-through",
-   "owner": "Onix Lead Engineer",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 1,
-   "endWk": 3,
-   "start": "Nov 23",
-   "end": "Dec 11",
-   "overdue": false
-  },
   {
    "id": "1.8",
    "task": "Baseline production agent on test set in text AND voice (separate ASR vs understanding issues)",
@@ -388,32 +375,6 @@
    "startWk": 2,
    "endWk": 3,
    "start": "Nov 30",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
-   "id": "1.9",
-   "task": "Track A: non-prod copy of DFCX agent; evaluate Gemini ASR vs Chirp, speech adaptation",
-   "owner": "Onix Lead Engineer",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 1,
-   "endWk": 3,
-   "start": "Nov 23",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
-   "id": "1.10",
-   "task": "Track A: identify priority guardrail fixes for prod (reasoning, queue & tool-name disclosure)",
-   "owner": "Onix Lead Engineer",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 1,
-   "endWk": 3,
-   "start": "Nov 23",
    "end": "Dec 11",
    "overdue": false
   },
@@ -431,19 +392,6 @@
    "overdue": false
   },
   {
-   "id": "1.12",
-   "task": "Track B: run regression set on candidate agent via NICE test entry point",
-   "owner": "Onix AI Architect",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 3,
-   "endWk": 3,
-   "start": "Dec 7",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
    "id": "1.14",
    "task": "Review conversation logging, redaction and retention vs data-handling policy",
    "owner": "Onix Lead Engineer",
@@ -454,6 +402,32 @@
    "endWk": 3,
    "start": "Nov 30",
    "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "1.4",
+   "task": "Receive issue tickets by root cause (speech, intent, routing, guardrails, knowledge, NICE); prioritize by caller impact",
+   "owner": "Onix AI Architect",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "In Progress",
+   "startWk": 1,
+   "endWk": 4,
+   "start": "Nov 23",
+   "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "1.5",
+   "task": "Analyze routing design: 100+ term-to-queue mapping across queues; find overlaps / fall-through",
+   "owner": "Onix Lead Engineer",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "In Progress",
+   "startWk": 1,
+   "endWk": 4,
+   "start": "Nov 23",
+   "end": "Dec 18",
    "overdue": false
   },
   {
@@ -483,8 +457,21 @@
    "overdue": false
   },
   {
+   "id": "1.12",
+   "task": "Track B: run regression set on the candidate CX Agent Studio agent (starts when access is granted)",
+   "owner": "Onix AI Architect",
+   "phase": "Assessment",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 4,
+   "start": "Dec 14",
+   "end": "Dec 18",
+   "overdue": false
+  },
+  {
    "id": "1.15",
-   "task": "Write Assessment & Path-to-Production Recommendation (findings, baseline, A vs B, backlog, targets)",
+   "task": "Write Assessment & Track B Path-to-Production plan (findings, current-state design, Track B approach, backlog, targets)",
    "owner": "Onix Lead Engineer",
    "phase": "Assessment",
    "type": "Task",
@@ -497,7 +484,7 @@
   },
   {
    "id": "1.16",
-   "task": "DECISION GATE: present Assessment & Path-to-Production Recommendation (Milestone 1)",
+   "task": "DECISION GATE: present Assessment & Track B Path-to-Production plan (Milestone 1)",
    "owner": "Onix PM",
    "phase": "Assessment",
    "type": "Milestone",
@@ -535,73 +522,8 @@
    "overdue": false
   },
   {
-   "id": "2.2",
-   "task": "Redesign/implement agent routing: single entry point to the 6 primary queues and wider 31-queue environment; resolve overlaps and fall-through",
-   "owner": "Onix Lead Engineer",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 4,
-   "endWk": 7,
-   "start": "Dec 14",
-   "end": "Jan 8",
-   "overdue": false
-  },
-  {
-   "id": "2.5",
-   "task": "Tune instructions, playbooks/flows, examples, session params for Medicaid terms + clarifying questions",
-   "owner": "Onix AI Architect",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 4,
-   "endWk": 7,
-   "start": "Dec 14",
-   "end": "Jan 8",
-   "overdue": false
-  },
-  {
-   "id": "2.6",
-   "task": "Configure ASR model, speech adaptation, phrase boosting, voice settings",
-   "owner": "Onix AI Architect",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 4,
-   "endWk": 7,
-   "start": "Dec 14",
-   "end": "Jan 8",
-   "overdue": false
-  },
-  {
-   "id": "2.7",
-   "task": "Guardrails: prompt-injection protection, scope limits, output controls, safe fallback to live-agent queue",
-   "owner": "Onix Lead Engineer",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 4,
-   "endWk": 7,
-   "start": "Dec 14",
-   "end": "Jan 8",
-   "overdue": false
-  },
-  {
-   "id": "2.8",
-   "task": "Tune data-store grounding; targeted sub-page additions only where tests show gaps",
-   "owner": "Onix AI Architect",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 4,
-   "endWk": 7,
-   "start": "Dec 14",
-   "end": "Jan 8",
-   "overdue": false
-  },
-  {
    "id": "2.9",
-   "task": "IF TRACK B: build the production CX Agent Studio agent from the latest production DFCX export and discovery inputs (not only the RISE prototype)",
+   "task": "TRACK B (selected): build the production CX Agent Studio agent from the latest production DFCX export and discovery inputs (routing, tuning, speech, guardrails, data-store grounding)",
    "owner": "Onix Lead Engineer",
    "phase": "Build & Cutover",
    "type": "Task",
@@ -611,34 +533,6 @@
    "start": "Dec 14",
    "end": "Jan 8",
    "overdue": false
-  },
-  {
-   "id": "A-28",
-   "type": "Action",
-   "title": "Build a table of the most frequent production call issues from the production call logs",
-   "task": "Build a table of the most frequent production call issues from the production call logs",
-   "description": "Categorize the production call IDs to identify the most common problems and prioritize fixes.",
-   "owner": "Onix AI Architect",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 7",
-   "end": "Dec 7",
-   "overdue": true,
-   "start": ""
-  },
-  {
-   "id": "A-25",
-   "type": "Action",
-   "title": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
-   "task": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
-   "description": "Check in DEV whether the cause of the dead-air handoff can be found, and confirm where the older Gemini version is still referenced.",
-   "owner": "Onix Lead Engineer",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 9",
-   "end": "Dec 9",
-   "overdue": false,
-   "start": ""
   },
   {
    "id": "A-29",
@@ -661,6 +555,34 @@
    "task": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
    "description": "Root cause analysis on the intent-issue examples OHCA provided; review findings mid-week; then start implementing and testing fixes in DEV.",
    "owner": "Onix Lead Engineer",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 14",
+   "end": "Dec 14",
+   "overdue": false,
+   "start": ""
+  },
+  {
+   "id": "A-25",
+   "type": "Action",
+   "title": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
+   "task": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
+   "description": "Check in DEV whether the cause of the dead-air handoff can be found, and confirm where the older Gemini version is still referenced.",
+   "owner": "Onix Lead Engineer",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 14",
+   "end": "Dec 14",
+   "overdue": false,
+   "start": ""
+  },
+  {
+   "id": "A-28",
+   "type": "Action",
+   "title": "Build a table of the most frequent production call issues from the production call logs",
+   "task": "Build a table of the most frequent production call issues from the production call logs",
+   "description": "Categorize the production call IDs to identify the most common problems and prioritize fixes.",
+   "owner": "Onix AI Architect",
    "priority": "High",
    "status": "In Progress",
    "due": "Dec 14",
@@ -712,19 +634,6 @@
    "overdue": false
   },
   {
-   "id": "I-03",
-   "type": "Issue",
-   "title": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
-   "task": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
-   "description": "The agent was capturing intent from retrieved knowledge-source content rather than the caller's question, so calls routed to the wrong skill. Dec 8: significant improvement after the Gemini 3.5 Flash migration was completed in all environments and datastore references were corrected; the Member Services queue dropped from over an hour to about 12 calls waiting. Remaining: Onix intent-recognition fixes (disambiguation examples, minor playbook updates), released once TEST is validated.",
-   "owner": "Onix Lead Engineer",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 11",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
    "id": "I-04",
    "type": "Issue",
    "title": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
@@ -738,16 +647,16 @@
    "overdue": false
   },
   {
-   "id": "R-06",
-   "type": "Risk",
-   "title": "Production changes right before the holiday break without a full testing process could introduce new issues while no one is available",
-   "task": "Production changes right before the holiday break without a full testing process could introduce new issues while no one is available",
-   "description": "Production fixes are close, but OHCA doesn't yet have a quick, accurate and comprehensive testing process (TEST environment still being repaired). Changes made just before Dec 24 could cause new problems over the break with limited support.",
-   "owner": "Onix PM",
+   "id": "I-03",
+   "type": "Issue",
+   "title": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
+   "task": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
+   "description": "The agent was capturing intent from retrieved knowledge-source content rather than the caller's question, so calls routed to the wrong skill. Dec 8: significant improvement after the Gemini 3.5 Flash migration was completed in all environments and datastore references were corrected; the Member Services queue dropped from over an hour to about 12 calls waiting. Remaining: Onix intent-recognition fixes (disambiguation examples, minor playbook updates), released once TEST is validated.",
+   "owner": "Onix Lead Engineer",
    "priority": "High",
-   "status": "Open",
-   "due": "Dec 11",
-   "end": "Dec 11",
+   "status": "In Progress",
+   "due": "Dec 17",
+   "end": "Dec 17",
    "overdue": false
   },
   {
@@ -761,6 +670,19 @@
    "status": "Open",
    "due": "Dec 15",
    "end": "Dec 15",
+   "overdue": false
+  },
+  {
+   "id": "R-06",
+   "type": "Risk",
+   "title": "Production changes right before the holiday break without a full testing process could introduce new issues while no one is available",
+   "task": "Production changes right before the holiday break without a full testing process could introduce new issues while no one is available",
+   "description": "Production fixes are close, but OHCA doesn't yet have a quick, accurate and comprehensive testing process (TEST environment still being repaired). Changes made just before Dec 24 could cause new problems over the break with limited support.",
+   "owner": "Onix PM",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 17",
+   "end": "Dec 17",
    "overdue": false
   }
  ]
