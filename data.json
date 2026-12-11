@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Thu Dec 10, 2026 at 2:11 PM EST",
+ "asOf": "Fri Dec 11, 2026 at 11:11 AM EST",
  "currentWeek": 3,
  "currentWeekLabel": "Week 3",
  "health": "At risk",
@@ -260,19 +260,6 @@
  ],
  "waiting": [
   {
-   "id": "A-34",
-   "type": "Action",
-   "title": "OHCA: confirm how the CX Agent Studio DEV agent is set up (Onix creates it, or OMES does) so the Track B build can start",
-   "task": "OHCA: confirm how the CX Agent Studio DEV agent is set up (Onix creates it, or OMES does) so the Track B build can start",
-   "description": "Onix now has access to the CX Agent Studio project, but no DEV agent exists yet. OHCA to confirm whether Onix can create it or OMES will, following the agreed environment and naming conventions.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 11",
-   "end": "Dec 11",
-   "overdue": false
-  },
-  {
    "id": "A-36",
    "type": "Action",
    "title": "Grant Google's Customer Engineer CX Agent Studio access matching the Onix Lead Engineer's",
@@ -283,6 +270,19 @@
    "status": "In Progress",
    "due": "Dec 11",
    "end": "Dec 11",
+   "overdue": false
+  },
+  {
+   "id": "A-34",
+   "type": "Action",
+   "title": "OHCA: confirm how the CX Agent Studio DEV agent is set up (Onix creates it, or OMES does) so the Track B build can start",
+   "task": "OHCA: confirm how the CX Agent Studio DEV agent is set up (Onix creates it, or OMES does) so the Track B build can start",
+   "description": "Onix now has access to the CX Agent Studio project, but no DEV agent exists yet. OHCA to confirm whether Onix can create it or OMES will, following the agreed environment and naming conventions.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 14",
+   "end": "Dec 14",
    "overdue": false
   },
   {
@@ -601,8 +601,8 @@
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 11",
-   "end": "Dec 11",
+   "due": "Dec 14",
+   "end": "Dec 14",
    "overdue": false
   },
   {
