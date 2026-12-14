@@ -1,17 +1,17 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Mon Dec 14, 2026 at 12:11 PM EST",
+ "asOf": "Mon Dec 14, 2026 at 2:11 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "Blocked",
  "counts": {
   "total": 48,
-  "done": 19,
+  "done": 14,
   "inProgress": 6,
-  "blocked": 1,
+  "blocked": 2,
   "overdue": 2,
-  "openIssues": 3,
+  "openIssues": 1,
   "openRisks": 1
  },
  "nextMilestone": {
@@ -132,9 +132,9 @@
   {
    "name": "Build & Cutover",
    "total": 21,
-   "done": 6,
-   "pct": 29,
-   "status": "In Progress",
+   "done": 1,
+   "pct": 5,
+   "status": "Blocked",
    "startWk": 4,
    "endWk": 9,
    "start": "Dec 14",
@@ -273,6 +273,19 @@
    "overdue": false
   },
   {
+   "id": "2.9",
+   "task": "TRACK B (selected): set up the CX Agent Studio DEV agent and build the core agent from scratch, using the latest production export and discovery inputs (starts when build permissions are in place)",
+   "owner": "Onix Lead Engineer",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Blocked",
+   "startWk": 4,
+   "endWk": 5,
+   "start": "Dec 14",
+   "end": "Dec 25",
+   "overdue": false
+  },
+  {
    "id": "A-36",
    "type": "Action",
    "title": "Grant Google's Customer Engineer CX Agent Studio access matching the Onix Lead Engineer's",
@@ -299,19 +312,6 @@
    "overdue": false
   },
   {
-   "id": "A-04",
-   "type": "Action",
-   "title": "Provide non-prod environment, NICE test entry point and test phone numbers",
-   "task": "Provide non-prod environment, NICE test entry point and test phone numbers",
-   "description": "Dialogflow CX dev and test environments are accessible (Nov 23). Still needed: NICE test entry point and test phone numbers.",
-   "owner": "OHCA NICE Admin",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 15",
-   "end": "Dec 15",
-   "overdue": false
-  },
-  {
    "id": "A-38",
    "type": "Action",
    "title": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
@@ -323,58 +323,6 @@
    "due": "Dec 16",
    "end": "Dec 16",
    "overdue": false
-  },
-  {
-   "id": "A-32",
-   "type": "Action",
-   "title": "OHCA/OMES: keyword routing flows (SoonerCare, benefits, Medicaid) and 2 new skills for the Jan 1 eligibility mandate",
-   "task": "OHCA/OMES: keyword routing flows (SoonerCare, benefits, Medicaid) and 2 new skills for the Jan 1 eligibility mandate",
-   "description": "OHCA has opened tickets for OMES to add keyword routing flows to reduce misrouting on the current agent, and OMES is adding 2 new skills and related playbook updates for the Jan 1 mandate. Not Onix work.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 17",
-   "end": "Dec 17",
-   "overdue": false
-  },
-  {
-   "id": "A-08",
-   "type": "Action",
-   "title": "Connect candidate CX Agent Studio agent to the NICE test entry point",
-   "task": "Connect candidate CX Agent Studio agent to the NICE test entry point",
-   "description": "Starts once CX Agent Studio access is granted (I-02) and the NICE test entry point is available (A-04).",
-   "owner": "OHCA NICE Admin",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 18",
-   "end": "Dec 18",
-   "overdue": false
-  },
-  {
-   "id": "A-09",
-   "type": "Action",
-   "title": "OHCA sign-off after the decision gate: confirm the Track B path-to-production plan and approve priority production fixes",
-   "task": "OHCA sign-off after the decision gate: confirm the Track B path-to-production plan and approve priority production fixes",
-   "description": "Onix shares the Assessment & Track B Path-to-Production plan on Tue Dec 15 and walks through it with OHCA and Google on Wed Dec 16. Within 2 business days, OHCA confirms the plan and approves the priority fixes that can go to production ahead of the full build. The build phase starts once this is confirmed.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 18",
-   "end": "Dec 18",
-   "overdue": false
-  },
-  {
-   "id": "A-22",
-   "type": "Action",
-   "title": "Add more intent-issue JSON examples and the Visio flow diagrams to the project folder",
-   "task": "Add more intent-issue JSON examples and the Visio flow diagrams to the project folder",
-   "description": "10 JSON examples added Dec 1; more to come. Flow diagrams document expected behavior.",
-   "owner": "OHCA",
-   "priority": "Medium",
-   "status": "Open",
-   "due": "Dec 4",
-   "end": "Dec 4",
-   "overdue": true
   },
   {
    "id": "A-40",
@@ -457,21 +405,8 @@
    "overdue": false
   },
   {
-   "id": "2.3",
-   "task": "Document skill/queue identifiers passed to NICE; hand off to NICE admin",
-   "owner": "Onix Lead Engineer",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 4,
-   "endWk": 5,
-   "start": "Dec 14",
-   "end": "Dec 25",
-   "overdue": false
-  },
-  {
-   "id": "2.9",
-   "task": "TRACK B (selected): build the production CX Agent Studio agent from the latest production DFCX export and discovery inputs (routing, tuning, speech, guardrails, data-store grounding)",
+   "id": "2.2",
+   "task": "TRACK B: routing in the CX Agent Studio agent - 6 primary queues and the wider 31-queue environment; intent from the caller's words (separate from knowledge retrieval); disambiguation for overlapping terms",
    "owner": "Onix Lead Engineer",
    "phase": "Build & Cutover",
    "type": "Task",
@@ -483,40 +418,38 @@
    "overdue": false
   },
   {
+   "id": "2.3",
+   "task": "TRACK B: NICE skill/queue mapping - document which NICE skill/queue ID (EN/ES/VI) the new agent passes for each routing outcome, including fallback to a live agent; validate against NICE's configuration and hand off to the NICE admin",
+   "owner": "Onix Lead Engineer",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 4,
+   "endWk": 7,
+   "start": "Dec 14",
+   "end": "Jan 8",
+   "overdue": false
+  },
+  {
+   "id": "2.5",
+   "task": "TRACK B: instructions, playbooks, examples and session parameters for Medicaid terms and clarifying questions",
+   "owner": "Onix Engineering",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 5,
+   "endWk": 8,
+   "start": "Dec 21",
+   "end": "Jan 15",
+   "overdue": false
+  },
+  {
    "id": "A-23",
    "type": "Action",
    "title": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
    "task": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
    "description": "Root cause analysis on the intent-issue examples OHCA provided; review findings mid-week; then start implementing and testing fixes in DEV.",
    "owner": "Onix Lead Engineer",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 14",
-   "end": "Dec 14",
-   "overdue": false,
-   "start": ""
-  },
-  {
-   "id": "A-25",
-   "type": "Action",
-   "title": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
-   "task": "Investigate the dead-air handoff and Gemini version in the lower environment (DEV); document the error code",
-   "description": "Check in DEV whether the cause of the dead-air handoff can be found, and confirm where the older Gemini version is still referenced.",
-   "owner": "Onix Lead Engineer",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 14",
-   "end": "Dec 14",
-   "overdue": false,
-   "start": ""
-  },
-  {
-   "id": "A-26",
-   "type": "Action",
-   "title": "Review the NICE configuration design document (service account and call handoff)",
-   "task": "Review the NICE configuration design document (service account and call handoff)",
-   "description": "Onix doesn't have access to the service accounts, so the NICE-side configuration needs to be understood from NICE. Dec 9: NICE design document received and with Onix for review; a working session with NICE only if the document doesn't answer the questions.",
-   "owner": "Onix AI Architect",
    "priority": "High",
    "status": "In Progress",
    "due": "Dec 14",
@@ -551,32 +484,6 @@
    "status": "In Progress",
    "due": "Dec 14",
    "end": "Dec 14",
-   "overdue": false
-  },
-  {
-   "id": "I-02",
-   "type": "Issue",
-   "title": "CX Agent Studio access and DEV agent setup (previously blocked at the organization level)",
-   "task": "CX Agent Studio access and DEV agent setup (previously blocked at the organization level)",
-   "description": "Dec 9: Onix now has access to the CX Agent Studio project space. A DEV agent hasn't been set up yet; Onix is confirming with OHCA how it should be created. Track B build starts once the DEV agent is in place.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 16",
-   "end": "Dec 16",
-   "overdue": false
-  },
-  {
-   "id": "I-03",
-   "type": "Issue",
-   "title": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
-   "task": "Member Services receiving about 43% more calls (intent taken from knowledge-source content)",
-   "description": "The agent was capturing intent from retrieved knowledge-source content rather than the caller's question, so calls routed to the wrong skill. Dec 8: significant improvement after the Gemini 3.5 Flash migration was completed in all environments and datastore references were corrected; the Member Services queue dropped from over an hour to about 12 calls waiting. Remaining: Onix intent-recognition fixes (disambiguation examples, minor playbook updates), released once TEST is validated.",
-   "owner": "Onix Lead Engineer",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 17",
-   "end": "Dec 17",
    "overdue": false
   },
   {
