@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Mon Dec 14, 2026 at 2:11 PM EST",
+ "asOf": "Mon Dec 14, 2026 at 2:22 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "Blocked",
@@ -320,6 +320,19 @@
    "owner": "OHCA",
    "priority": "High",
    "status": "Open",
+   "due": "Dec 16",
+   "end": "Dec 16",
+   "overdue": false
+  },
+  {
+   "id": "A-22",
+   "type": "Action",
+   "title": "Add more intent-issue JSON examples and the Visio flow diagrams to the project folder",
+   "task": "Add more intent-issue JSON examples and the Visio flow diagrams to the project folder",
+   "description": "10 JSON examples added Dec 1; more to come. Flow diagrams document expected behavior.",
+   "owner": "OHCA",
+   "priority": "Medium",
+   "status": "In Progress",
    "due": "Dec 16",
    "end": "Dec 16",
    "overdue": false
