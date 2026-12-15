@@ -1,16 +1,16 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Tue Dec 15, 2026 at 12:11 AM EST",
+ "asOf": "Tue Dec 15, 2026 at 3:11 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "Blocked",
  "counts": {
   "total": 48,
-  "done": 15,
-  "inProgress": 5,
-  "blocked": 2,
-  "overdue": 1,
+  "done": 18,
+  "inProgress": 3,
+  "blocked": 1,
+  "overdue": 0,
   "openIssues": 1,
   "openRisks": 1
  },
@@ -121,9 +121,9 @@
   {
    "name": "Assessment",
    "total": 17,
-   "done": 11,
-   "pct": 65,
-   "status": "Blocked",
+   "done": 14,
+   "pct": 82,
+   "status": "In Progress",
    "startWk": 1,
    "endWk": 4,
    "start": "Nov 23",
@@ -260,19 +260,6 @@
  ],
  "waiting": [
   {
-   "id": "1.12",
-   "task": "Track B: run regression set on the candidate CX Agent Studio agent (starts when access is granted)",
-   "owner": "Onix AI Architect",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "Blocked",
-   "startWk": 4,
-   "endWk": 4,
-   "start": "Dec 14",
-   "end": "Dec 18",
-   "overdue": false
-  },
-  {
    "id": "2.9",
    "task": "TRACK B (selected): set up the CX Agent Studio DEV agent and build the core agent from scratch, using the latest production export and discovery inputs (starts when build permissions are in place)",
    "owner": "Onix Lead Engineer",
@@ -339,19 +326,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "1.6",
-   "task": "Build regression test set (<=150): each queue, top tickets, medical terms, ES/VI, out-of-scope, prompt attacks, no-input/no-match",
-   "owner": "Onix AI Architect",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 1,
-   "endWk": 4,
-   "start": "Nov 23",
-   "end": "Dec 18",
-   "overdue": false
-  },
   {
    "id": "1.19",
    "task": "Production routing fix: diagnose why intent is taken from knowledge-source content (Member Services volume); implement and test fixes in DEV",
