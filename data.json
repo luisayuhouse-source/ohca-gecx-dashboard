@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Tue Dec 15, 2026 at 3:11 PM EST",
+ "asOf": "Tue Dec 15, 2026 at 6:12 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "Blocked",
@@ -104,6 +104,20 @@
    "start": "Feb 1",
    "holiday": false,
    "current": false
+  },
+  {
+   "n": 12,
+   "label": "W12",
+   "start": "Feb 8",
+   "holiday": false,
+   "current": false
+  },
+  {
+   "n": 13,
+   "label": "W13",
+   "start": "Feb 15",
+   "holiday": false,
+   "current": false
   }
  ],
  "phases": [
@@ -136,9 +150,9 @@
    "pct": 5,
    "status": "Blocked",
    "startWk": 4,
-   "endWk": 9,
+   "endWk": 11,
    "start": "Dec 14",
-   "end": "Jan 22"
+   "end": "Feb 5"
   },
   {
    "name": "Hypercare & Close",
@@ -146,10 +160,10 @@
    "done": 0,
    "pct": 0,
    "status": "Not Started",
-   "startWk": 9,
-   "endWk": 11,
-   "start": "Jan 18",
-   "end": "Feb 5"
+   "startWk": 11,
+   "endWk": 13,
+   "start": "Feb 1",
+   "end": "Feb 19"
   }
  ],
  "milestones": [
@@ -199,10 +213,10 @@
    "phase": "Build & Cutover",
    "type": "Milestone",
    "status": "Not Started",
-   "startWk": 8,
-   "endWk": 8,
-   "start": "Jan 11",
-   "end": "Jan 15",
+   "startWk": 10,
+   "endWk": 10,
+   "start": "Jan 25",
+   "end": "Jan 29",
    "overdue": false
   },
   {
@@ -212,10 +226,10 @@
    "phase": "Build & Cutover",
    "type": "Milestone",
    "status": "Not Started",
-   "startWk": 9,
-   "endWk": 9,
-   "start": "Jan 18",
-   "end": "Jan 22",
+   "startWk": 11,
+   "endWk": 11,
+   "start": "Feb 1",
+   "end": "Feb 5",
    "overdue": false
   },
   {
@@ -225,10 +239,10 @@
    "phase": "Build & Cutover",
    "type": "Milestone",
    "status": "Not Started",
-   "startWk": 9,
-   "endWk": 9,
-   "start": "Jan 18",
-   "end": "Jan 22",
+   "startWk": 11,
+   "endWk": 11,
+   "start": "Feb 1",
+   "end": "Feb 5",
    "overdue": false
   },
   {
@@ -238,10 +252,10 @@
    "phase": "Hypercare & Close",
    "type": "Milestone",
    "status": "Not Started",
-   "startWk": 11,
-   "endWk": 11,
-   "start": "Feb 1",
-   "end": "Feb 5",
+   "startWk": 13,
+   "endWk": 13,
+   "start": "Feb 15",
+   "end": "Feb 19",
    "overdue": false
   },
   {
@@ -251,10 +265,10 @@
    "phase": "Hypercare & Close",
    "type": "Milestone",
    "status": "Not Started",
-   "startWk": 11,
-   "endWk": 11,
-   "start": "Feb 1",
-   "end": "Feb 5",
+   "startWk": 13,
+   "endWk": 13,
+   "start": "Feb 15",
+   "end": "Feb 19",
    "overdue": false
   }
  ],
@@ -266,10 +280,10 @@
    "phase": "Build & Cutover",
    "type": "Task",
    "status": "Blocked",
-   "startWk": 4,
-   "endWk": 5,
-   "start": "Dec 14",
-   "end": "Dec 25",
+   "startWk": 5,
+   "endWk": 7,
+   "start": "Dec 21",
+   "end": "Jan 8",
    "overdue": false
   },
   {
@@ -379,19 +393,6 @@
    "overdue": false
   },
   {
-   "id": "2.2",
-   "task": "TRACK B: routing in the CX Agent Studio agent - 6 primary queues and the wider 31-queue environment; intent from the caller's words (separate from knowledge retrieval); disambiguation for overlapping terms",
-   "owner": "Onix Lead Engineer",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 4,
-   "endWk": 7,
-   "start": "Dec 14",
-   "end": "Jan 8",
-   "overdue": false
-  },
-  {
    "id": "2.3",
    "task": "TRACK B: NICE skill/queue mapping - document which NICE skill/queue ID (EN/ES/VI) the new agent passes for each routing outcome, including fallback to a live agent; validate against NICE's configuration and hand off to the NICE admin",
    "owner": "Onix Lead Engineer",
@@ -399,21 +400,8 @@
    "type": "Task",
    "status": "Not Started",
    "startWk": 4,
-   "endWk": 7,
-   "start": "Dec 14",
-   "end": "Jan 8",
-   "overdue": false
-  },
-  {
-   "id": "2.5",
-   "task": "TRACK B: instructions, playbooks, examples and session parameters for Medicaid terms and clarifying questions",
-   "owner": "Onix Engineering",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 5,
    "endWk": 8,
-   "start": "Dec 21",
+   "start": "Dec 14",
    "end": "Jan 15",
    "overdue": false
   },
