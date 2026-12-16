@@ -1,14 +1,14 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 16, 2026 at 2:11 PM EST",
+ "asOf": "Wed Dec 16, 2026 at 3:11 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "Blocked",
  "counts": {
   "total": 48,
-  "done": 19,
-  "inProgress": 2,
+  "done": 20,
+  "inProgress": 1,
   "blocked": 1,
   "overdue": 0,
   "openIssues": 2,
@@ -135,8 +135,8 @@
   {
    "name": "Assessment",
    "total": 17,
-   "done": 15,
-   "pct": 88,
+   "done": 16,
+   "pct": 94,
    "status": "In Progress",
    "startWk": 1,
    "endWk": 4,
@@ -353,19 +353,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "1.19",
-   "task": "Production routing fix: diagnose why intent is taken from knowledge-source content (Member Services volume); implement and test fixes in DEV",
-   "owner": "Onix Lead Engineer",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 2,
-   "endWk": 4,
-   "start": "Nov 30",
-   "end": "Dec 18",
-   "overdue": false
-  },
   {
    "id": "1.16",
    "task": "DECISION GATE: present Assessment & Track B Path-to-Production plan (Milestone 1)",
