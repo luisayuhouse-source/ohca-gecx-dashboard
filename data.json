@@ -1,17 +1,17 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 16, 2026 at 12:11 AM EST",
+ "asOf": "Wed Dec 16, 2026 at 12:11 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "Blocked",
  "counts": {
   "total": 48,
-  "done": 18,
-  "inProgress": 3,
+  "done": 19,
+  "inProgress": 2,
   "blocked": 1,
   "overdue": 0,
-  "openIssues": 1,
+  "openIssues": 2,
   "openRisks": 1
  },
  "nextMilestone": {
@@ -135,8 +135,8 @@
   {
    "name": "Assessment",
    "total": 17,
-   "done": 14,
-   "pct": 82,
+   "done": 15,
+   "pct": 88,
    "status": "In Progress",
    "startWk": 1,
    "endWk": 4,
@@ -326,6 +326,19 @@
    "overdue": false
   },
   {
+   "id": "A-09",
+   "type": "Action",
+   "title": "OHCA sign-off after the decision gate: confirm the Track B path-to-production plan and approve priority production fixes",
+   "task": "OHCA sign-off after the decision gate: confirm the Track B path-to-production plan and approve priority production fixes",
+   "description": "Onix shares the Assessment & Track B Path-to-Production plan and walks through it with OHCA and Google on Wed Dec 16. Within 2 business days, OHCA confirms the plan and approves the priority fixes that can go to production ahead of the full build. The build phase starts once this is confirmed.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 18",
+   "end": "Dec 18",
+   "overdue": false
+  },
+  {
    "id": "A-40",
    "type": "Action",
    "title": "Google: document the Gemini model migration steps for the current Dialogflow CX agent, for OMES",
@@ -350,19 +363,6 @@
    "startWk": 2,
    "endWk": 4,
    "start": "Nov 30",
-   "end": "Dec 18",
-   "overdue": false
-  },
-  {
-   "id": "1.15",
-   "task": "Write Assessment & Track B Path-to-Production plan (findings, current-state design, Track B approach, backlog, targets)",
-   "owner": "Onix Lead Engineer",
-   "phase": "Assessment",
-   "type": "Task",
-   "status": "In Progress",
-   "startWk": 3,
-   "endWk": 4,
-   "start": "Dec 7",
    "end": "Dec 18",
    "overdue": false
   },
@@ -447,6 +447,19 @@
    "due": "Dec 14",
    "end": "Dec 14",
    "overdue": true
+  },
+  {
+   "id": "I-02",
+   "type": "Issue",
+   "title": "CX Agent Studio access and DEV agent setup (previously blocked at the organization level)",
+   "task": "CX Agent Studio access and DEV agent setup (previously blocked at the organization level)",
+   "description": "Onix has access to the CX Agent Studio project space, but no app (agent) has been created yet, so assigned roles can't be confirmed and no build work has started. A single consolidated role request, limited to the OHCA app, is being submitted, and OMES is creating the app. Track B build starts once the app exists and the roles are in place.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "Open",
+   "due": "Dec 18",
+   "end": "Dec 18",
+   "overdue": false
   },
   {
    "id": "R-01",
