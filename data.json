@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Wed Dec 16, 2026 at 3:11 PM EST",
+ "asOf": "Thu Dec 17, 2026 at 12:12 AM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "Blocked",
@@ -323,7 +323,7 @@
    "status": "Open",
    "due": "Dec 16",
    "end": "Dec 16",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "A-09",
