@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Thu Dec 17, 2026 at 10:11 AM EST",
+ "asOf": "Thu Dec 17, 2026 at 2:11 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "Blocked",
@@ -400,7 +400,7 @@
    "title": "Send OHCA the exact list of targeted-fix changes made in DEV and TEST, so OHCA can test against it",
    "task": "Send OHCA the exact list of targeted-fix changes made in DEV and TEST, so OHCA can test against it",
    "description": "OHCA asked for exactly what was updated in DEV and TEST for the targeted fix (disambiguation examples, playbook instruction changes, Gemini 3.5 Flash update) to complete proper testing before written sign-off and promotion.",
-   "owner": "Onix Lead Engineer",
+   "owner": "Onix AI Architect",
    "priority": "High",
    "status": "Open",
    "due": "Dec 17",
