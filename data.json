@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Thu Dec 17, 2026 at 2:25 PM EST",
+ "asOf": "Thu Dec 17, 2026 at 3:11 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "At risk",
@@ -12,7 +12,7 @@
   "blocked": 0,
   "overdue": 0,
   "openIssues": 1,
-  "openRisks": 1
+  "openRisks": 0
  },
  "nextMilestone": {
   "id": "2.22",
@@ -402,26 +402,13 @@
    "type": "Issue",
    "title": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
    "task": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
-   "description": "OHCA found the TEST environment was never provisioned or used, and calls NICE passed to the agent went to dead air. Dec 8: the service accounts and TEST role are now in place. Next: switch to the new accounts and retest the call handoff in DEV and TEST; NICE configuration review if issues remain (A-26).",
+   "description": "Target: TEST environment validated end to end, with the call handoff working in DEV and TEST. OHCA found TEST was never provisioned or used, and calls NICE passed to the agent went to dead air. OHCA is cleaning up the NICE and OHCA service accounts so all three environments match; OHCA testing and release of the targeted fix depend on this.",
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 14",
-   "end": "Dec 14",
-   "overdue": true
-  },
-  {
-   "id": "R-01",
-   "type": "Risk",
-   "title": "Decision gate moved to Mon Dec 14 - Tue Dec 15 so the Track B plan reflects CX Agent Studio access",
-   "task": "Decision gate moved to Mon Dec 14 - Tue Dec 15 so the Track B plan reflects CX Agent Studio access",
-   "description": "Google selected Track B as the path. CX Agent Studio access is only now coming through, so the decision gate moves from Fri Dec 11 to Mon Dec 14 - Tue Dec 15. Remaining risk: further access delays push Track B build dates.",
-   "owner": "Onix PM",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 15",
-   "end": "Dec 15",
-   "overdue": true
+   "due": "Dec 18",
+   "end": "Dec 18",
+   "overdue": false
   }
  ]
 }
