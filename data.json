@@ -1,17 +1,17 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Thu Dec 17, 2026 at 2:11 PM EST",
+ "asOf": "Thu Dec 17, 2026 at 2:24 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
- "health": "Blocked",
+ "health": "At risk",
  "counts": {
   "total": 48,
   "done": 21,
   "inProgress": 0,
-  "blocked": 1,
+  "blocked": 0,
   "overdue": 0,
-  "openIssues": 2,
+  "openIssues": 1,
   "openRisks": 1
  },
  "nextMilestone": {
@@ -148,7 +148,7 @@
    "total": 21,
    "done": 1,
    "pct": 5,
-   "status": "Blocked",
+   "status": "In Progress",
    "startWk": 4,
    "endWk": 11,
    "start": "Dec 14",
@@ -274,19 +274,6 @@
  ],
  "waiting": [
   {
-   "id": "2.9",
-   "task": "TRACK B (selected): set up the CX Agent Studio DEV agent and build the core agent from scratch, using the latest production export and discovery inputs (starts when build permissions are in place)",
-   "owner": "Onix Lead Engineer",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Blocked",
-   "startWk": 5,
-   "endWk": 7,
-   "start": "Dec 21",
-   "end": "Jan 8",
-   "overdue": false
-  },
-  {
    "id": "A-36",
    "type": "Action",
    "title": "Grant Google's Customer Engineer CX Agent Studio access matching the Onix Lead Engineer's",
@@ -297,19 +284,6 @@
    "status": "In Progress",
    "due": "Dec 11",
    "end": "Dec 11",
-   "overdue": true
-  },
-  {
-   "id": "A-34",
-   "type": "Action",
-   "title": "OHCA: confirm how the CX Agent Studio DEV agent is set up (Onix creates it, or OMES does) so the Track B build can start",
-   "task": "OHCA: confirm how the CX Agent Studio DEV agent is set up (Onix creates it, or OMES does) so the Track B build can start",
-   "description": "Onix now has access to the CX Agent Studio project, but no DEV agent exists yet. OHCA to confirm whether Onix can create it or OMES will, following the agreed environment and naming conventions.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 14",
-   "end": "Dec 14",
    "overdue": true
   },
   {
@@ -351,6 +325,19 @@
    "endWk": 4,
    "start": "Dec 14",
    "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "2.9",
+   "task": "TRACK B (selected): set up the CX Agent Studio DEV agent and build the core agent from scratch, using the latest production export and discovery inputs (starts when build permissions are in place)",
+   "owner": "Onix Lead Engineer",
+   "phase": "Build & Cutover",
+   "type": "Task",
+   "status": "Not Started",
+   "startWk": 5,
+   "endWk": 7,
+   "start": "Dec 21",
+   "end": "Jan 8",
    "overdue": false
   },
   {
@@ -422,19 +409,6 @@
    "due": "Dec 14",
    "end": "Dec 14",
    "overdue": true
-  },
-  {
-   "id": "I-02",
-   "type": "Issue",
-   "title": "CX Agent Studio access and DEV agent setup (previously blocked at the organization level)",
-   "task": "CX Agent Studio access and DEV agent setup (previously blocked at the organization level)",
-   "description": "Onix has access to the CX Agent Studio project space, but no app (agent) has been created yet, so assigned roles can't be confirmed and no build work has started. A single consolidated role request, limited to the OHCA app, is being submitted, and OMES is creating the app. Track B build starts once the app exists and the roles are in place.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 18",
-   "end": "Dec 18",
-   "overdue": false
   },
   {
    "id": "R-01",
