@@ -1,17 +1,17 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Fri Dec 18, 2026 at 12:35 PM EST",
+ "asOf": "Fri Dec 18, 2026 at 12:41 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
- "health": "At risk",
+ "health": "On track",
  "counts": {
   "total": 48,
   "done": 21,
   "inProgress": 0,
   "blocked": 0,
   "overdue": 0,
-  "openIssues": 1,
+  "openIssues": 0,
   "openRisks": 0
  },
  "nextMilestone": {
@@ -274,19 +274,6 @@
  ],
  "waiting": [
   {
-   "id": "A-38",
-   "type": "Action",
-   "title": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
-   "task": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
-   "description": "Onix builds and tests the targeted fixes in DEV and TEST (target Dec 14). OHCA then tests them and confirms in writing that they're ready, ahead of the last production change (~Dec 16-17). OMES promotes changes to production.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 16",
-   "end": "Dec 16",
-   "overdue": true
-  },
-  {
    "id": "A-36",
    "type": "Action",
    "title": "Grant Google's Customer Engineer CX Agent Studio access matching the Onix Lead Engineer's",
@@ -354,19 +341,5 @@
    "overdue": false
   }
  ],
- "raid": [
-  {
-   "id": "I-04",
-   "type": "Issue",
-   "title": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
-   "task": "TEST environment never provisioned; DEV, TEST and PROD out of sync",
-   "description": "Target: TEST environment validated end to end, with the call handoff working in DEV and TEST. OHCA found TEST was never provisioned or used, and calls NICE passed to the agent went to dead air. OHCA is cleaning up the NICE and OHCA service accounts so all three environments match; OHCA testing and release of the targeted fix depend on this.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 18",
-   "end": "Dec 18",
-   "overdue": false
-  }
- ]
+ "raid": []
 }
