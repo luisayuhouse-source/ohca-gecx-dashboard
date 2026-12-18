@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Fri Dec 18, 2026 at 12:41 PM EST",
+ "asOf": "Fri Dec 18, 2026 at 1:11 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "On track",
@@ -297,6 +297,19 @@
    "status": "Open",
    "due": "Dec 18",
    "end": "Dec 18",
+   "overdue": false
+  },
+  {
+   "id": "A-51",
+   "type": "Action",
+   "title": "OMES: add a \"flow.failed\" event handler on the \"Check Language\" page so empty-intent callers are re-prompted (current agent)",
+   "task": "OMES: add a \"flow.failed\" event handler on the \"Check Language\" page so empty-intent callers are re-prompted (current agent)",
+   "description": "Short-term fix for empty-intent calls on the current agent: when the playbook returns a flow.failed event after no-input, callers get stuck on \"Check Language\". An event handler re-prompts and re-enters the playbook. Pavan (OMES) makes the change; Kat (Onix) provides guidance. OHCA tests it with the CEV/HMS updates.",
+   "owner": "OHCA",
+   "priority": "Medium",
+   "status": "Open",
+   "due": "Dec 23",
+   "end": "Dec 23",
    "overdue": false
   }
  ],
