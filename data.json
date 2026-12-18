@@ -1,7 +1,7 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Fri Dec 18, 2026 at 12:11 AM EST",
+ "asOf": "Fri Dec 18, 2026 at 12:35 PM EST",
  "currentWeek": 4,
  "currentWeekLabel": "Week 4",
  "health": "At risk",
@@ -274,6 +274,19 @@
  ],
  "waiting": [
   {
+   "id": "A-38",
+   "type": "Action",
+   "title": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
+   "task": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
+   "description": "Onix builds and tests the targeted fixes in DEV and TEST (target Dec 14). OHCA then tests them and confirms in writing that they're ready, ahead of the last production change (~Dec 16-17). OMES promotes changes to production.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 16",
+   "end": "Dec 16",
+   "overdue": true
+  },
+  {
    "id": "A-36",
    "type": "Action",
    "title": "Grant Google's Customer Engineer CX Agent Studio access matching the Onix Lead Engineer's",
@@ -282,22 +295,9 @@
    "owner": "OHCA",
    "priority": "High",
    "status": "In Progress",
-   "due": "Dec 11",
-   "end": "Dec 11",
-   "overdue": true
-  },
-  {
-   "id": "A-38",
-   "type": "Action",
-   "title": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
-   "task": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
-   "description": "Onix builds and tests the targeted fixes in DEV and TEST (target Dec 14). OHCA then tests them and confirms in writing that they're ready, ahead of the last production change (~Dec 16-17). OMES promotes changes to production.",
-   "owner": "OHCA",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 16",
-   "end": "Dec 16",
-   "overdue": true
+   "due": "Dec 22",
+   "end": "Dec 22",
+   "overdue": false
   },
   {
    "id": "A-40",
@@ -352,48 +352,6 @@
    "start": "Dec 14",
    "end": "Jan 15",
    "overdue": false
-  },
-  {
-   "id": "A-23",
-   "type": "Action",
-   "title": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
-   "task": "Hold a smaller technical session on production issues; implement and test improvements in DEV and report results",
-   "description": "Root cause analysis on the intent-issue examples OHCA provided; review findings mid-week; then start implementing and testing fixes in DEV.",
-   "owner": "Onix Lead Engineer",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 14",
-   "end": "Dec 14",
-   "overdue": true,
-   "start": ""
-  },
-  {
-   "id": "A-29",
-   "type": "Action",
-   "title": "Document the current-state design of the agent and its routing (how it works today)",
-   "task": "Document the current-state design of the agent and its routing (how it works today)",
-   "description": "Existing documentation describes the intended design, not the current setup. A current-state design is needed before production fixes can be analyzed and tested safely.",
-   "owner": "Onix AI Architect",
-   "priority": "High",
-   "status": "In Progress",
-   "due": "Dec 15",
-   "end": "Dec 15",
-   "overdue": true,
-   "start": ""
-  },
-  {
-   "id": "A-46",
-   "type": "Action",
-   "title": "Send OHCA the exact list of targeted-fix changes made in DEV and TEST, so OHCA can test against it",
-   "task": "Send OHCA the exact list of targeted-fix changes made in DEV and TEST, so OHCA can test against it",
-   "description": "OHCA asked for exactly what was updated in DEV and TEST for the targeted fix (disambiguation examples, playbook instruction changes, Gemini 3.5 Flash update) to complete proper testing before written sign-off and promotion.",
-   "owner": "Onix AI Architect",
-   "priority": "High",
-   "status": "Open",
-   "due": "Dec 17",
-   "end": "Dec 17",
-   "overdue": true,
-   "start": ""
   }
  ],
  "raid": [
