@@ -1,9 +1,9 @@
 {
  "title": "OHCA GECX Voice Agent Stabilization",
  "subtitle": "Onix · Google · Oklahoma Health Care Authority",
- "asOf": "Sun Dec 20, 2026 at 5:11 PM EST",
- "currentWeek": 4,
- "currentWeekLabel": "Week 4",
+ "asOf": "Mon Dec 21, 2026 at 12:11 AM EST",
+ "currentWeek": 5,
+ "currentWeekLabel": "Week 5",
  "health": "At risk",
  "counts": {
   "total": 48,
@@ -54,14 +54,14 @@
    "label": "W4",
    "start": "Dec 14",
    "holiday": false,
-   "current": true
+   "current": false
   },
   {
    "n": 5,
    "label": "W5",
    "start": "Dec 21",
    "holiday": false,
-   "current": false
+   "current": true
   },
   {
    "n": 6,
@@ -287,6 +287,32 @@
    "overdue": false
   },
   {
+   "id": "A-32",
+   "type": "Action",
+   "title": "OHCA/OMES: keyword routing flows (SoonerCare, benefits, Medicaid) and 2 new skills for the Jan 1 eligibility mandate",
+   "task": "OHCA/OMES: keyword routing flows (SoonerCare, benefits, Medicaid) and 2 new skills for the Jan 1 eligibility mandate",
+   "description": "OHCA has opened tickets for OMES to add keyword routing flows to reduce misrouting on the current agent, and OMES is adding 2 new skills and related playbook updates for the Jan 1 mandate. Not Onix work.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 30",
+   "end": "Dec 30",
+   "overdue": false
+  },
+  {
+   "id": "A-38",
+   "type": "Action",
+   "title": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
+   "task": "OHCA: test the Track A fixes in TEST and confirm in writing before they're promoted to production",
+   "description": "Onix builds and tests the targeted fixes in DEV and TEST (target Dec 14). OHCA then tests them and confirms in writing that they're ready, ahead of the last production change (~Dec 16-17). OMES promotes changes to production.",
+   "owner": "OHCA",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "Dec 30",
+   "end": "Dec 30",
+   "overdue": false
+  },
+  {
    "id": "A-40",
    "type": "Action",
    "title": "Google: document the Gemini model migration steps for the current Dialogflow CX agent, for OMES",
@@ -314,19 +340,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "2.1",
-   "task": "Confirm January build priorities with Kat and Javier (M1 backlog, section 9, mapped to tasks 2.2-2.11)",
-   "owner": "Onix PM",
-   "phase": "Build & Cutover",
-   "type": "Task",
-   "status": "Not Started",
-   "startWk": 4,
-   "endWk": 4,
-   "start": "Dec 14",
-   "end": "Dec 18",
-   "overdue": true
-  },
   {
    "id": "2.9",
    "task": "TRACK B (selected): set up the CX Agent Studio DEV agent and build the core agent from scratch, using the latest production export and discovery inputs (starts when build permissions are in place)",
